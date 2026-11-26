@@ -1,6 +1,6 @@
 import sys
 import pandas as pd
-from yt_client import clean_name, get_playlist_id, get_ytmusic, verify_playlist_ownership
+from yt_client import clean_name, get_playlist_client, get_playlist_id
 
 YOUR_PLAYLIST_ID = get_playlist_id()
 MAX_PLAYLIST_SIZE = 50
@@ -10,15 +10,15 @@ DECISION_COLUMNS = [
 ]
 
 try:
-    yt = get_ytmusic(require_auth=True)
+    client = get_playlist_client(require_auth=True)
     print(f"🎯 Target Playlist: {YOUR_PLAYLIST_ID}\n")
-    print("📋 Inspecting current playlist items and verifying ownership...")
-    raw_playlist = verify_playlist_ownership(yt, YOUR_PLAYLIST_ID)
+    print("📋 Verifying playlist ownership and fetching current items...")
+    client.verify_ownership(YOUR_PLAYLIST_ID)
+    raw_items = client.get_playlist_tracks(YOUR_PLAYLIST_ID)
 except Exception as e:
     print(f"❌ {e}", file=sys.stderr)
     sys.exit(1)
 
-raw_items = raw_playlist.get("tracks", [])
 print(f"✅ Total items physically in playlist: {len(raw_items)}\n")
 
 # Strict In-Playlist Deduplication (detecting both repeated videoIds and repeated titles)
@@ -28,13 +28,13 @@ current_active_tracks = []
 duplicate_removals = []
 
 for item in raw_items:
-    vid = item.get("videoId")
-    set_vid = item.get("setVideoId")
-    title = item.get("title", "Unknown")
-    artist = item.get("artists", [{}])[0].get("name", "Unknown") if item.get("artists") else "Unknown"
+    vid = item.get("track_id")
+    item_id = item.get("item_id")
+    title = item.get("track_name", "Unknown")
+    artist = item.get("artist", "Unknown")
     song_key = f"{clean_name(title)}---{clean_name(artist)}"
 
-    if not vid or not set_vid:
+    if not vid or not item_id:
         continue
 
     if vid in seen_video_ids or song_key in seen_song_keys:
@@ -42,7 +42,7 @@ for item in raw_items:
         duplicate_removals.append({
             "action": "REMOVE",
             "track_id": vid,
-            "set_video_id": set_vid,
+            "set_video_id": item_id,
             "track_name": title,
             "artist": artist,
             "cluster": "-",
@@ -54,7 +54,7 @@ for item in raw_items:
         seen_song_keys.add(song_key)
         current_active_tracks.append({
             "track_id": vid,
-            "set_video_id": set_vid,
+            "item_id": item_id,
             "track_name": title,
             "artist": artist,
             "clean_key": song_key,
@@ -84,7 +84,7 @@ for track in current_active_tracks:
         to_remove.append({
             "action": "REMOVE",
             "track_id": track["track_id"],
-            "set_video_id": track["set_video_id"],
+            "set_video_id": track["item_id"],
             "track_name": track["track_name"],
             "artist": track["artist"],
             "cluster": meta.get("cluster", "-"),

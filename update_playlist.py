@@ -1,14 +1,14 @@
 import os
 import sys
 import pandas as pd
-from yt_client import get_playlist_id, get_ytmusic, verify_playlist_ownership
+from yt_client import get_playlist_client, get_playlist_id
 
 YOUR_PLAYLIST_ID = get_playlist_id()
 
 try:
-    yt = get_ytmusic(require_auth=True)
+    client = get_playlist_client(require_auth=True)
     print(f"🎯 Target Playlist: {YOUR_PLAYLIST_ID}\n")
-    verify_playlist_ownership(yt, YOUR_PLAYLIST_ID)
+    client.verify_ownership(YOUR_PLAYLIST_ID)
 except Exception as e:
     print(f"❌ {e}", file=sys.stderr)
     sys.exit(1)
@@ -39,23 +39,23 @@ if not to_remove_rows.empty:
     items_to_remove = []
 
     for _, row in to_remove_rows.iterrows():
-        set_vid = str(row.get("set_video_id", "")).strip()
+        item_id = str(row.get("set_video_id", "")).strip()
         vid = str(row.get("track_id", "")).strip()
-        if set_vid and set_vid != "nan" and vid and vid != "nan":
-            items_to_remove.append({"videoId": vid, "setVideoId": set_vid})
+        if item_id and item_id != "nan" and vid and vid != "nan":
+            items_to_remove.append({"track_id": vid, "item_id": item_id})
 
     if len(items_to_remove) < len(to_remove_rows):
-        pl_live = yt.get_playlist(YOUR_PLAYLIST_ID)
+        live_tracks = client.get_playlist_tracks(YOUR_PLAYLIST_ID)
         vids_to_del = set(to_remove_rows["track_id"].tolist())
-        for track in pl_live.get("tracks", []):
-            if track.get("videoId") in vids_to_del and track.get("setVideoId"):
-                entry = {"videoId": track["videoId"], "setVideoId": track["setVideoId"]}
+        for track in live_tracks:
+            if track["track_id"] in vids_to_del and track["item_id"]:
+                entry = {"track_id": track["track_id"], "item_id": track["item_id"]}
                 if entry not in items_to_remove:
                     items_to_remove.append(entry)
 
     if items_to_remove:
         try:
-            yt.remove_playlist_items(YOUR_PLAYLIST_ID, items_to_remove)
+            client.remove_tracks(YOUR_PLAYLIST_ID, items_to_remove)
             print(f"✅ Successfully removed {len(items_to_remove)} tracks (including any duplicates)!")
         except Exception as e:
             print(f"❌ Error removing tracks: {e}", file=sys.stderr)
@@ -70,7 +70,7 @@ if not to_add_rows.empty:
     print("\n➕ Executing song additions...")
     to_add_ids = to_add_rows["track_id"].tolist()
     try:
-        yt.add_playlist_items(YOUR_PLAYLIST_ID, to_add_ids, duplicates=False)
+        client.add_tracks(YOUR_PLAYLIST_ID, to_add_ids)
         print(f"✅ Successfully added {len(to_add_ids)} new qualifying tracks!")
         for _, row in to_add_rows.iterrows():
             print(f"   + {row['track_name']} — {row['artist']}")
@@ -82,19 +82,18 @@ else:
 
 # 3. Final Verification
 print("\n🔍 Verifying final playlist status...")
-final_pl = yt.get_playlist(YOUR_PLAYLIST_ID)
-final_tracks = final_pl.get("tracks", [])
+final_tracks = client.get_playlist_tracks(YOUR_PLAYLIST_ID)
 print(f"🎉 Final Playlist Count: {len(final_tracks)} / 50 songs!")
 if len(final_tracks) > 50:
     print("⚠️  Warning: Playlist slightly exceeded 50, trimming excess...")
     excess = final_tracks[50:]
     excess_removals = [
-        {"videoId": t["videoId"], "setVideoId": t["setVideoId"]}
+        {"track_id": t["track_id"], "item_id": t["item_id"]}
         for t in excess
-        if t.get("setVideoId")
+        if t.get("item_id")
     ]
     if excess_removals:
-        yt.remove_playlist_items(YOUR_PLAYLIST_ID, excess_removals)
+        client.remove_tracks(YOUR_PLAYLIST_ID, excess_removals)
         print("✅ Trimmed back to exact 50 songs.")
 
 print("\n🎉 Playlist sync completed successfully!")

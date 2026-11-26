@@ -7,7 +7,7 @@ from ytmusicapi.auth.oauth import RefreshingToken
 from ytmusicapi.helpers import get_authorization
 
 
-from yt_client import _load_oauth_credentials, get_playlist_id
+from yt_client import YouTubeDataClient, get_playlist_id, load_oauth_credentials
 
 
 def setup_oauth() -> None:
@@ -15,7 +15,7 @@ def setup_oauth() -> None:
     print("\n🔐 Permanent Google OAuth Setup (Never Expires Like Cookies)")
     print("-" * 60)
 
-    existing = _load_oauth_credentials()
+    existing = load_oauth_credentials()
     if existing:
         client_id, client_secret = existing
         print("✅ Found existing OAuth credentials in folder.")
@@ -40,9 +40,9 @@ def setup_oauth() -> None:
     with open("oauth_credentials.json", "w", encoding="utf-8") as f:
         json.dump({"client_id": client_id, "client_secret": client_secret}, f, indent=2)
 
-    yt = YTMusic("oauth.json", oauth_credentials=credentials)
-    pl = yt.get_playlist(get_playlist_id())
-    print(f"\n✅ OAuth verified! Playlist '{pl.get('title')}' owned={pl.get('owned')}")
+    yt_data = YouTubeDataClient("oauth.json", client_id, client_secret)
+    pl = yt_data.verify_ownership(get_playlist_id())
+    print(f"\n✅ OAuth verified! Playlist '{pl['snippet']['title']}' is owned by your account.")
     print("✅ Saved oauth.json and oauth_credentials.json (both gitignored).")
 
 

@@ -1,12 +1,13 @@
 import csv
 import math
 import re
-from yt_client import clean_name, get_playlist_id, get_ytmusic
+from yt_client import clean_name, get_playlist_client, get_playlist_id, get_search_client
 
 YOUR_PLAYLIST_ID = get_playlist_id()
 
-print("🎵 Initializing YouTube Music API...")
-yt = get_ytmusic(require_auth=False)
+print("🎵 Initializing YouTube Music search & playlist clients...")
+yt_search = get_search_client()
+playlist_client = get_playlist_client(require_auth=False)
 
 
 def parse_views_to_popularity(v, rank_in_results=0):
@@ -35,14 +36,13 @@ def parse_views_to_popularity(v, rank_in_results=0):
 
 # 1. Fetch current playlist tracks so they participate in re-ranking tournament
 playlist_tracks = {}
-try:
-    print(f"📋 Fetching current playlist tracks from {YOUR_PLAYLIST_ID}...")
-    pl = yt.get_playlist(YOUR_PLAYLIST_ID)
-    for item in pl.get("tracks", []):
-        vid = item.get("videoId")
-        if vid:
-            title = item.get("title", "Unknown")
-            artist = item.get("artists", [{}])[0].get("name", "Unknown") if item.get("artists") else "Unknown"
+if playlist_client is not None:
+    try:
+        print(f"📋 Fetching current playlist tracks from {YOUR_PLAYLIST_ID}...")
+        for item in playlist_client.get_playlist_tracks(YOUR_PLAYLIST_ID):
+            vid = item["track_id"]
+            title = item["track_name"]
+            artist = item["artist"]
             key = f"{clean_name(title)}---{clean_name(artist)}"
             playlist_tracks[vid] = {
                 "track_id": vid,
@@ -50,15 +50,15 @@ try:
                 "artist": artist,
                 "clean_key": key,
                 "popularity": 85,  # Baseline loyalty score for current tracks
-                "duration_sec": item.get("duration_seconds") or 210,
+                "duration_sec": item.get("duration_sec") or 210,
                 "explicit": 0,
                 "in_playlist": 1,
             }
-    print(f"✅ Found {len(playlist_tracks)} tracks currently in playlist")
-except Exception as e:
-    print(f"⚠️  Could not read current playlist: {e}")
+        print(f"✅ Found {len(playlist_tracks)} tracks currently in playlist")
+    except Exception as e:
+        print(f"⚠️  Could not read current playlist: {e}")
 
-# 2. Search broad trending categories
+# 2. Search broad trending categories (zero YouTube Data API quota cost)
 search_queries = [
     "top hits 2026", "best songs 2026", "trending music 2026",
     "viral songs 2026", "pop hits 2026", "hip hop 2026",
@@ -69,13 +69,12 @@ search_queries = [
 print("\n🎵 Searching trending tracks across multi-genre categories...")
 candidate_dict = {}
 
-# Seed with current playlist tracks
 for data in playlist_tracks.values():
     candidate_dict[data["clean_key"]] = data
 
 for query in search_queries:
     try:
-        results = yt.search(query, filter="songs", limit=15)
+        results = yt_search.search(query, filter="songs", limit=15)
     except Exception as e:
         print(f"⚠️  Query '{query}' error: {e}")
         continue
@@ -95,6 +94,7 @@ for query in search_queries:
             if pop > candidate_dict[key]["popularity"]:
                 candidate_dict[key]["popularity"] = pop
                 candidate_dict[key]["track_id"] = vid
+                candidate_dict[key]["duration_sec"] = duration
         else:
             candidate_dict[key] = {
                 "track_id": vid,
