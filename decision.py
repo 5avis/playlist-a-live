@@ -1,135 +1,126 @@
-import pandas as pd
-from ytmusicapi import YTMusic
-import os
 import sys
-import re
+import pandas as pd
+from yt_client import clean_name, get_playlist_id, get_ytmusic, verify_playlist_ownership
 
-YOUR_PLAYLIST_ID = os.getenv("YT_PLAYLIST_ID", "PLQZ2bR5J0yDY")
+YOUR_PLAYLIST_ID = get_playlist_id()
 MAX_PLAYLIST_SIZE = 50
+DECISION_COLUMNS = [
+    "action", "track_id", "set_video_id", "track_name",
+    "artist", "cluster", "popularity", "reason",
+]
 
-if not os.path.exists('browser.json'):
-    print("⚠️  browser.json not found. Please provide authentication.")
+try:
+    yt = get_ytmusic(require_auth=True)
+    print(f"🎯 Target Playlist: {YOUR_PLAYLIST_ID}\n")
+    print("📋 Inspecting current playlist items and verifying ownership...")
+    raw_playlist = verify_playlist_ownership(yt, YOUR_PLAYLIST_ID)
+except Exception as e:
+    print(f"❌ {e}", file=sys.stderr)
     sys.exit(1)
 
-yt = YTMusic('browser.json')
-print(f"✅ Connected to YouTube Music (Target Playlist: {YOUR_PLAYLIST_ID})\n")
-
-def clean_name(text):
-    if not text:
-        return ""
-    t = re.sub(r'\(.*?\)', '', text)
-    t = re.sub(r'\[.*?\]', '', t)
-    t = re.sub(r'\|.*', '', t)
-    t = re.sub(r'ft\..*|feat\..*', '', t, flags=re.IGNORECASE)
-    t = re.sub(r'[^a-zA-Z0-9\s]', '', t)
-    return ' '.join(t.split()).strip().lower()
-
-# 1. Fetch live playlist items
-print("📋 Inspecting current playlist items and scanning for duplicates...")
-raw_playlist = yt.get_playlist(YOUR_PLAYLIST_ID)
-raw_items = raw_playlist.get('tracks', [])
+raw_items = raw_playlist.get("tracks", [])
 print(f"✅ Total items physically in playlist: {len(raw_items)}\n")
 
-# 2. Strict In-Playlist Deduplication (detecting both repeated videoIds and repeated titles)
+# Strict In-Playlist Deduplication (detecting both repeated videoIds and repeated titles)
 seen_video_ids = set()
 seen_song_keys = set()
 current_active_tracks = []
 duplicate_removals = []
 
 for item in raw_items:
-    vid = item.get('videoId')
-    set_vid = item.get('setVideoId')
-    title = item.get('title', 'Unknown')
-    artist = item.get('artists', [{}])[0].get('name', 'Unknown') if item.get('artists') else 'Unknown'
+    vid = item.get("videoId")
+    set_vid = item.get("setVideoId")
+    title = item.get("title", "Unknown")
+    artist = item.get("artists", [{}])[0].get("name", "Unknown") if item.get("artists") else "Unknown"
     song_key = f"{clean_name(title)}---{clean_name(artist)}"
 
     if not vid or not set_vid:
         continue
 
-    # If this video ID or song title was already seen in the playlist, mark THIS duplicate occurrence for deletion
     if vid in seen_video_ids or song_key in seen_song_keys:
         print(f"🗑️  Duplicate detected in playlist: '{title}' — '{artist}' (will remove duplicate instance)")
         duplicate_removals.append({
-            'action': 'REMOVE',
-            'track_id': vid,
-            'set_video_id': set_vid,
-            'track_name': title,
-            'artist': artist,
-            'reason': 'DUPLICATE'
+            "action": "REMOVE",
+            "track_id": vid,
+            "set_video_id": set_vid,
+            "track_name": title,
+            "artist": artist,
+            "cluster": "-",
+            "popularity": "-",
+            "reason": "DUPLICATE",
         })
     else:
         seen_video_ids.add(vid)
         seen_song_keys.add(song_key)
         current_active_tracks.append({
-            'track_id': vid,
-            'set_video_id': set_vid,
-            'track_name': title,
-            'artist': artist,
-            'clean_key': song_key
+            "track_id": vid,
+            "set_video_id": set_vid,
+            "track_name": title,
+            "artist": artist,
+            "clean_key": song_key,
         })
 
 print(f"✅ Unique songs currently in playlist: {len(current_active_tracks)}")
 print(f"⚠️  Duplicates flagged for immediate removal: {len(duplicate_removals)}\n")
 
-# 3. Load ranked candidate tracks from ML clustering
+# Load ranked candidate tracks from ML clustering
 print("📋 Loading ranked candidates from tracks_clustered.csv...")
-clustered_df = pd.read_csv('tracks_clustered.csv')
+clustered_df = pd.read_csv("tracks_clustered.csv")
+clustered_df = clustered_df.drop_duplicates(subset=["track_id"]).drop_duplicates(subset=["clean_key"])
 
-# Ensure candidates are deduplicated
-clustered_df = clustered_df.drop_duplicates(subset=['track_id']).drop_duplicates(subset=['clean_key'])
-
-# Select top 50 globally best tracks
 target_top_50 = clustered_df.head(MAX_PLAYLIST_SIZE)
-target_video_ids = set(target_top_50['track_id'].tolist())
-target_song_keys = set(target_top_50['clean_key'].tolist())
+target_video_ids = set(target_top_50["track_id"].tolist())
+target_song_keys = set(target_top_50["clean_key"].tolist())
+track_meta = clustered_df.set_index("track_id").to_dict("index")
 
 print(f"🎯 Target optimal pool size: {len(target_top_50)} tracks\n")
 
-# 4. Calculate Removals & Additions
 to_remove = []
 to_keep = []
 
-# A current song is removed if it's no longer in the target top 50
 for track in current_active_tracks:
-    if track['track_id'] not in target_video_ids and track['clean_key'] not in target_song_keys:
+    if track["track_id"] not in target_video_ids and track["clean_key"] not in target_song_keys:
+        meta = track_meta.get(track["track_id"], {})
         to_remove.append({
-            'action': 'REMOVE',
-            'track_id': track['track_id'],
-            'set_video_id': track['set_video_id'],
-            'track_name': track['track_name'],
-            'artist': track['artist'],
-            'reason': 'DROPPED_FROM_TOP_50'
+            "action": "REMOVE",
+            "track_id": track["track_id"],
+            "set_video_id": track["set_video_id"],
+            "track_name": track["track_name"],
+            "artist": track["artist"],
+            "cluster": meta.get("cluster", "-"),
+            "popularity": meta.get("popularity", "-"),
+            "reason": "DROPPED_FROM_TOP_50",
         })
     else:
         to_keep.append(track)
 
-# How many slots can we add without exceeding MAX_PLAYLIST_SIZE?
 active_remaining = len(to_keep)
 available_slots = max(0, MAX_PLAYLIST_SIZE - active_remaining)
 
-current_keys_active = set(t['clean_key'] for t in to_keep)
-current_vids_active = set(t['track_id'] for t in to_keep)
+current_keys_active = set(t["clean_key"] for t in to_keep)
+current_vids_active = set(t["track_id"] for t in to_keep)
 
 to_add = []
 for _, row in target_top_50.iterrows():
-    if row['track_id'] not in current_vids_active and row['clean_key'] not in current_keys_active:
+    if row["track_id"] not in current_vids_active and row["clean_key"] not in current_keys_active:
         if len(to_add) < available_slots:
             to_add.append({
-                'action': 'ADD',
-                'track_id': row['track_id'],
-                'set_video_id': '',
-                'track_name': row['track_name'],
-                'artist': row['artist'],
-                'reason': 'NEW_QUALIFIER'
+                "action": "ADD",
+                "track_id": row["track_id"],
+                "set_video_id": "",
+                "track_name": row["track_name"],
+                "artist": row["artist"],
+                "cluster": row["cluster"],
+                "popularity": row["popularity"],
+                "reason": "NEW_QUALIFIER",
             })
 
-# Combine all decisions
 all_decisions = duplicate_removals + to_remove + to_add
-decisions_df = pd.DataFrame(all_decisions)
-decisions_df.to_csv('decisions.csv', index=False)
+decisions_df = pd.DataFrame(all_decisions, columns=DECISION_COLUMNS)
+decisions_df.to_csv("decisions.csv", index=False)
 
 print("=" * 60)
-print(f"📊 TOURNAMENT SUMMARY:")
+print("📊 TOURNAMENT SUMMARY:")
 print(f"  • Songs to keep:     {len(to_keep)}")
 print(f"  • Songs to remove:   {len(to_remove) + len(duplicate_removals)} ({len(duplicate_removals)} duplicates, {len(to_remove)} dropped)")
 print(f"  • New songs to add:  {len(to_add)}")

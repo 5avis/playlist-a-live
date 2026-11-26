@@ -5,29 +5,48 @@ on:
     - cron: '0 0 * * *'
   workflow_dispatch:
 
+permissions:
+  contents: write
+
 jobs:
   run-pipeline:
     runs-on: ubuntu-latest
 
     steps:
       - name: Checkout code
-        uses: actions/checkout@v3
+        uses: actions/checkout@v4
 
       - name: Set up Python
-        uses: actions/setup-python@v4
+        uses: actions/setup-python@v5
         with:
           python-version: '3.11'
 
       - name: Install dependencies
         run: pip install ytmusicapi pandas scikit-learn matplotlib requests
 
-      - name: Create browser.json from secrets
+      - name: Restore YouTube Music credentials from secrets
+        env:
+          YTM_OAUTH_JSON: ${{ secrets.YTM_OAUTH_JSON }}
+          YTM_BROWSER_JSON: ${{ secrets.YTM_BROWSER_JSON }}
         run: |
-          echo '${{ secrets.YTM_BROWSER_JSON }}' > browser.json
+          if [ -n "$YTM_OAUTH_JSON" ]; then
+            printf '%s' "$YTM_OAUTH_JSON" > oauth.json
+            echo "✅ Loaded oauth.json from YTM_OAUTH_JSON secret"
+          fi
+          if [ -n "$YTM_BROWSER_JSON" ]; then
+            printf '%s' "$YTM_BROWSER_JSON" > browser.json
+            echo "✅ Loaded browser.json from YTM_BROWSER_JSON secret"
+          fi
+          if [ ! -s oauth.json ] && [ ! -s browser.json ]; then
+            echo "❌ Neither YTM_OAUTH_JSON nor YTM_BROWSER_JSON secret is configured!"
+            exit 1
+          fi
 
       - name: Run PLAYLIVE pipeline
         env:
-          YT_PLAYLIST_ID: ${{ secrets.YT_PLAYLIST_ID }}
+          YT_PLAYLIST_ID: ${{ secrets.YT_PLAYLIST_ID || 'PLQZ2bR5J0yDY' }}
+          YTM_CLIENT_ID: ${{ secrets.YTM_CLIENT_ID }}
+          YTM_CLIENT_SECRET: ${{ secrets.YTM_CLIENT_SECRET }}
         run: python run_pipeline.py
 
       - name: Save CSVs back to repo
@@ -35,5 +54,10 @@ jobs:
           git config --global user.email "273328604+5avis@users.noreply.github.com"
           git config --global user.name "5avis"
           git add activity_log.csv decisions.csv trending_tracks.csv tracks_with_features.csv tracks_clustered.csv elbow_curve.png
-          git diff --staged --quiet || git commit -m "Daily update $(date +'%Y-%m-%d')"
-          git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/5avis/playlist-a-live.git
+          if ! git diff --staged --quiet; then
+            git commit -m "Daily update $(date +'%Y-%m-%d')"
+            git pull --rebase origin main
+            git push https://x-access-token:${{ secrets.GITHUB_TOKEN }}@github.com/5avis/playlist-a-live.git
+          else
+            echo "ℹ️ No state changes to commit."
+          fi
