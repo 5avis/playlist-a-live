@@ -4,6 +4,7 @@ __pycache__/
 browser.json
 oauth.json
 oauth_credentials.json
+playlist-a-live.json
 .cache
 *.pyc
 

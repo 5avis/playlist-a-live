@@ -7,23 +7,32 @@ from ytmusicapi.auth.oauth import RefreshingToken
 from ytmusicapi.helpers import get_authorization
 
 
+from yt_client import _load_oauth_credentials, get_playlist_id
+
+
 def setup_oauth() -> None:
     """Create permanent auto-refreshing oauth.json + oauth_credentials.json."""
     print("\n🔐 Permanent Google OAuth Setup (Never Expires Like Cookies)")
     print("-" * 60)
-    print("Prerequisite (1-time, 100% free in Google Cloud Console):")
-    print("1. Open https://console.cloud.google.com/apis/library/youtube.googleapis.com")
-    print("   and click ENABLE on 'YouTube Data API v3'.")
-    print("2. Go to APIs & Services -> OAuth consent screen -> Publish App (or add yourself as Test User).")
-    print("   (Tip: Publishing to 'Production' prevents Google's 7-day test token expiration.)")
-    print("3. Go to Credentials -> Create Credentials -> OAuth client ID")
-    print("   -> Application type: 'TVs and Limited Input devices'.\n")
 
-    client_id = input("Enter Google OAuth Client ID: ").strip()
-    client_secret = input("Enter Google OAuth Client Secret: ").strip()
-    if not client_id or not client_secret:
-        print("❌ Client ID and Client Secret are required.")
-        sys.exit(1)
+    existing = _load_oauth_credentials()
+    if existing:
+        client_id, client_secret = existing
+        print("✅ Found existing OAuth credentials in folder.")
+    else:
+        print("Prerequisite (1-time, 100% free in Google Cloud Console):")
+        print("1. Open https://console.cloud.google.com/apis/library/youtube.googleapis.com")
+        print("   and click ENABLE on 'YouTube Data API v3'.")
+        print("2. Go to APIs & Services -> OAuth consent screen -> Publish App (or add yourself as Test User).")
+        print("   (Tip: Publishing to 'Production' prevents Google's 7-day test token expiration.)")
+        print("3. Go to Credentials -> Create Credentials -> OAuth client ID")
+        print("   -> Application type: 'TVs and Limited Input devices'.\n")
+
+        client_id = input("Enter Google OAuth Client ID: ").strip()
+        client_secret = input("Enter Google OAuth Client Secret: ").strip()
+        if not client_id or not client_secret:
+            print("❌ Client ID and Client Secret are required.")
+            sys.exit(1)
 
     credentials = OAuthCredentials(client_id=client_id, client_secret=client_secret)
     RefreshingToken.prompt_for_token(credentials, open_browser=True, to_file="oauth.json")
@@ -32,7 +41,7 @@ def setup_oauth() -> None:
         json.dump({"client_id": client_id, "client_secret": client_secret}, f, indent=2)
 
     yt = YTMusic("oauth.json", oauth_credentials=credentials)
-    pl = yt.get_playlist("PLQZ2bR5J0yDY")
+    pl = yt.get_playlist(get_playlist_id())
     print(f"\n✅ OAuth verified! Playlist '{pl.get('title')}' owned={pl.get('owned')}")
     print("✅ Saved oauth.json and oauth_credentials.json (both gitignored).")
 

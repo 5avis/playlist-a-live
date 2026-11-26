@@ -30,13 +30,15 @@ def _load_oauth_credentials() -> tuple[str, str] | None:
     if client_id and client_secret:
         return client_id, client_secret
 
-    if os.path.exists("oauth_credentials.json"):
-        with open("oauth_credentials.json", "r", encoding="utf-8") as f:
-            data = json.load(f)
-        cid = (data.get("client_id") or "").strip()
-        csec = (data.get("client_secret") or "").strip()
-        if cid and csec:
-            return cid, csec
+    for path in ("oauth_credentials.json", "playlist-a-live.json"):
+        if os.path.exists(path):
+            with open(path, "r", encoding="utf-8") as f:
+                data = json.load(f)
+            block = data.get("installed") or data.get("web") or data
+            cid = (block.get("client_id") or "").strip()
+            csec = (block.get("client_secret") or "").strip()
+            if cid and csec:
+                return cid, csec
 
     return None
 
