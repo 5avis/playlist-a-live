@@ -1,125 +1,123 @@
 rank,track_id,track_name,artist,clean_key,popularity,rank_score,popularity_tier,duration_sec,duration_score,explicit,in_playlist,trend_score
-1,r7zTKRonHXM,Closer (feat. Halsey),The Chainsmokers,closer---the chainsmokers,98,0.9919,2,246.0,0.9037,0,0,0.9727
-2,r7Rn4ryE_w8,Sunflower (Spider-Man: Into the Spider-Verse),Post Malone,sunflower---post malone,97,0.9839,2,159.0,0.8161,0,1,0.9918
-3,rJ0D1GbDq1Q,Let Me Love You,DJ Snake,let me love you---dj snake,97,0.9758,2,206.0,0.9988,0,1,1.0
-4,J7p4bzqLvCw,Blinding Lights,The Weeknd,blinding lights---the weeknd,96,0.9677,2,202.0,0.995,0,1,1.0
-5,3_g2un5M350,Starboy,The Weeknd,starboy---the weeknd,96,0.9597,2,231.0,0.9661,0,1,1.0
-6,JucvYrdSIcM,That's What I Like,Bruno Mars,thats what i like---bruno mars,96,0.9516,2,207.0,0.9993,0,1,1.0
-7,RmYCOm4ehKs,Save Your Tears,The Weeknd,save your tears---the weeknd,96,0.9435,2,216.0,0.9972,0,1,0.9998
-8,vTMAa6zZ7jY,7 Years,Lukas Graham,7 years---lukas graham,96,0.9355,2,238.0,0.9406,0,1,0.9885
-9,9_bTl2vvYQg,Golden,HUNTR/X,golden---huntrx,96,0.9274,2,195.0,0.9826,0,0,0.952
-10,XfEMj-z3TtA,STAY,The Kid LAROI,stay---the kid laroi,95,0.9194,2,142.0,0.6968,0,1,0.9413
-11,aWkPBCF8rFU,Beauty And A Beat,Justin Bieber,beauty and a beat---justin bieber,94,0.9113,2,228.0,0.975,0,1,0.9752
-12,YhK2NwPIdt4,Young Dumb & Broke,Khalid,young dumb broke---khalid,94,0.9032,2,203.0,0.9962,0,1,0.9755
-13,UWn9RdueB7E,Gata Only,FloyyMenor,gata only---floyymenor,94,0.8952,2,222.0,0.9888,0,1,0.9716
-14,5HZ7QBnMX34,Smack That,Akon,smack that---akon,94,0.8871,2,213.0,0.9993,0,1,0.9704
-15,ge4M2dVBgTw,Saiyaara (Movie: Saiyaara),Faheem Abdullah,saiyaara---faheem abdullah,93,0.879,2,371.0,0.132,0,1,0.8325
-16,RG-D4bcg54s,Lush Life,Zara Larsson,lush life---zara larsson,93,0.871,2,202.0,0.995,0,1,0.9591
-17,Gayw5AQvWcQ,"Shararat (From ""Dhurandhar"")",Shashwat Sachdev,shararat---shashwat sachdev,92,0.8629,2,225.0,0.9826,0,1,0.9494
-18,eXkHvT--DBU,Zaalima,Arijit Singh,zaalima---arijit singh,92,0.8548,2,300.0,0.5311,0,1,0.8788
-19,i1o1p_DD6TU,"Gehra Hua (From ""Dhurandhar"")",Shashwat Sachdev,gehra hua---shashwat sachdev,92,0.8468,2,363.0,0.1606,0,1,0.8205
-20,WMK3JXG3Fx0,Infinity,Jaymes Young,infinity---jaymes young,92,0.8387,2,238.0,0.9406,0,1,0.9346
-21,aykb9pGfTR4,Copines,Aya Nakamura,copines---aya nakamura,92,0.8306,2,172.0,0.8933,0,1,0.9247
-22,ZSRzCbpIxZo,Snowman,Sia,snowman---sia,92,0.8226,2,166.0,0.8596,0,1,0.9169
-23,WqHzTIjoooQ,Udaarian,Satinder Sartaaj,udaarian---satinder sartaaj,92,0.8145,2,343.0,0.2511,0,0,0.7827
-24,TR19QSL7WuQ,Ordinary,Alex Warren,ordinary---alex warren,92,0.8065,2,187.0,0.9595,0,0,0.8862
-25,zAiIgYOH4Ys,KALYANI (Remix),ARJN,kalyani---arjn,91,0.7984,2,270.0,0.7548,0,1,0.8877
-26,7nVctvQVz0U,The Fate of Ophelia,Taylor Swift,the fate of ophelia---taylor swift,91,0.7903,2,227.0,0.9777,0,1,0.9183
-27,6xzN8Nt0Pok,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,i wanna dance with somebody---whitney houston,91,0.7823,2,292.0,0.5914,0,1,0.8575
-28,f419vqAt8PU,"Ishq (From ""Lost;Found"")",Faheem Abdullah,ishq---faheem abdullah,91,0.7742,2,229.0,0.9722,0,1,0.9118
-29,DPaqlPFznBI,A Bar Song (Tipsy),Shaboozey,a bar song---shaboozey,90,0.7661,2,172.0,0.8933,0,1,0.8921
-30,3zh9Wb1KuW8,Shinunoga E-Wa,Fujii Kaze,shinunoga ewa---fujii kaze,90,0.7581,2,186.0,0.956,0,1,0.8987
-31,Ht2O3xYjJik,Kiss It Better,Rihanna,kiss it better---rihanna,90,0.75,2,254.0,0.8596,1,0,0.8414
-32,tOaizzQG8Cw,"Pavazha Malli (From ""Think Indie"")",Sai Abhyankkar,pavazha malli---sai abhyankkar,89,0.7419,2,253.0,0.8655,0,1,0.8745
-33,BU5kkhpgLz8,"Deewaniyat (From ""Ek Deewane Ki Deewaniyat"") (Original Motion Picture Soundtrack)",Vishal Mishra,deewaniyat---vishal mishra,89,0.7339,2,258.0,0.8353,0,1,0.8672
-34,6qI-va1F5ck,Dreamers (Music from the FIFA World Cup Qatar 2022 Official Soundtrack) (feat. FIFA Sound),Jung Kook,dreamers---jung kook,89,0.7258,2,202.0,0.995,0,0,0.8483
-35,ZB0amc1TZ3Y,NO BATIDÃO,ZXKAI,no batido---zxkai,89,0.7177,2,90.0,0.3247,1,0,0.7449
-36,xukbqwRuN5w,Choosin' Texas,Ella Langley,choosin texas---ella langley,88,0.7097,2,232.0,0.9629,0,1,0.8728
-37,vOfyxPRunFM,Animal,KATSEYE,animal---katseye,88,0.7016,2,159.0,0.8161,0,1,0.848
-38,qZTVU04UOO4,SWIM,BTS,swim---bts,88,0.6935,2,160.0,0.8226,0,1,0.8461
-39,lbEtG0ZjyJA,"Aaya Sher (From ""The Paradise"") (Telugu)",Anirudh Ravichander,aaya sher---anirudh ravichander,88,0.6855,2,287.0,0.6293,0,0,0.7743
-40,5F28ye50-Kc,Teh Hijau,Tulus,teh hijau---tulus,87,0.6774,2,213.0,0.9993,0,1,0.862
-41,XSTTBVFiObg,"Aura 10/10 (From ""Meesaya Murukku 2"")",Hiphop Tamizha,aura 1010---hiphop tamizha,87,0.6694,2,130.0,0.6065,0,0,0.7603
-42,JCcUifiu3UU,Opalite,Taylor Swift,opalite---taylor swift,87,0.6613,2,236.0,0.9486,0,0,0.8087
-43,TQqBjSAK52s,Ishq Hai,Anurag Saikia,ishq hai---anurag saikia,87,0.6532,2,313.0,0.4366,0,0,0.7291
-44,P4UnrmPFPA4,"Naal Nachna (From ""Dhurandhar"")",Shashwat Sachdev,naal nachna---shashwat sachdev,87,0.6452,2,156.0,0.7963,0,0,0.7803
-45,a58xaPrYhcQ,YAMA,DYSTINCT,yama---dystinct,87,0.6371,2,160.0,0.8226,0,0,0.7814
-46,UmBNAt4xMSE,Sesi Potret (feat. Ari Lesmana),eńau,sesi potret---eau,87,0.629,2,243.0,0.9184,0,0,0.7929
-47,H9MnCXG9zhg,Ain't No Love In Oklahoma (From Twisters: The Album),Luke Combs,aint no love in oklahoma---luke combs,86,0.621,2,211.0,0.9999,0,1,0.8373
-48,_gyultVTesk,2.0,BTS,20---bts,86,0.6129,2,235.0,0.9523,0,1,0.8274
-49,COatCg74F70,Thodi Si Daaru,AP Dhillon,thodi si daaru---ap dhillon,86,0.6048,2,181.0,0.9364,0,0,0.7821
-50,8qNUnJlUOJA,Guzarish,Satinder Sartaaj,guzarish---satinder sartaaj,86,0.5968,2,289.0,0.6141,0,0,0.731
-51,4-LSGXUR6Tg,Bangles,Sanju Rathod,bangles---sanju rathod,86,0.5887,2,212.0,0.9997,0,0,0.786
-52,xTvyyoF_LZY,Shape of You,Ed Sheeran,shape of you---ed sheeran,85,0.5806,2,210.0,1.0,0,1,0.8182
-53,cfhwSpSDA9c,Unstoppable,Sia,unstoppable---sia,85,0.5726,2,210.0,1.0,0,1,0.8154
-54,n9qQiuwBywU,Humnava Mere,Jubin Nautiyal,humnava mere---jubin nautiyal,85,0.5645,2,210.0,1.0,0,1,0.8126
-55,LRPGqNeav_M,Titanium (feat. Sia),David Guetta,titanium---david guetta,85,0.5565,2,210.0,1.0,0,1,0.8098
-56,duOH5cKyS2A,"Lutt Le Gaya (From ""Dhurandhar"")",Shashwat Sachdev,lutt le gaya---shashwat sachdev,85,0.5484,2,210.0,1.0,0,1,0.8069
-57,-BJt4fCAtZE,Arz Kiya Hai | Coke Studio Bharat,Anuv Jain,arz kiya hai---anuv jain,85,0.5403,2,210.0,1.0,0,1,0.8041
-58,ndHnHIgQxys,Базовый минимум,SABI,---sabi,85,0.5323,2,210.0,1.0,0,1,0.8013
-59,_gyultVTesk,BTS (방탄소년단) '2.0' Official MV,HYBE LABELS,bts 20 official mv---hybe labels,85,0.5242,2,210.0,1.0,0,1,0.7985
-60,Kx7B-XvmFtE,Believer,Imagine Dragons,believer---imagine dragons,85,0.5161,2,210.0,1.0,0,1,0.7956
-61,IxJjY5T9yag,The Box,Roddy Ricch,the box---roddy ricch,85,0.5081,2,210.0,1.0,0,1,0.7928
-62,9kznlAwE-8o,Mockingbird,Eminem,mockingbird---eminem,85,0.5,2,210.0,1.0,0,1,0.79
-63,LjxulQ1bEWg,Tyga - Taste (Official Video) ft. Offset,TygaVEVO,tyga taste---tygavevo,85,0.4919,2,210.0,1.0,0,1,0.7872
-64,tqxRidAWER8,Without Me,Eminem,without me---eminem,85,0.4839,2,210.0,1.0,0,1,0.7844
-65,Xx1SrbxH1JU,Not Like Us,Kendrick Lamar,not like us---kendrick lamar,85,0.4758,2,210.0,1.0,0,1,0.7815
-66,vTIQu2NFXC8,Residuals,Chris Brown,residuals---chris brown,85,0.4677,2,210.0,1.0,0,1,0.7787
-67,3zf0cvxd0t0,Abracadabra,Lady Gaga,abracadabra---lady gaga,85,0.4597,2,210.0,1.0,0,1,0.7759
-68,DZhNgVyIrHw,All My Life,Lil Durk,all my life---lil durk,85,0.4516,2,210.0,1.0,0,1,0.7731
-69,nXrFeFW0YoM,LAAVAN,Jasmine Sandlas,laavan---jasmine sandlas,85,0.4435,2,186.0,0.956,0,0,0.7236
-70,SBOwcGnwuKM,Udi Udi,Aneesh,udi udi---aneesh,85,0.4355,2,162.0,0.8353,0,0,0.7027
-71,fImgNQqBxOA,Jackpot,Cheema Y,jackpot---cheema y,85,0.4274,2,176.0,0.9136,0,0,0.7116
-72,v1Xz2upWoHQ,Shela,Sam Deep,shela---sam deep,84,0.4194,1,380.0,0.1046,0,0,0.5825
-73,1gcG6j_RD1k,Aarzu,Noor,aarzu---noor,84,0.4113,1,188.0,0.9629,0,0,0.7084
-74,iBUnDct2YGw,5-7,Karan Aujla,57---karan aujla,84,0.4032,1,155.0,0.7895,0,0,0.6795
-75,ufCaQrNCUC4,Ashke,Karan Aujla,ashke---karan aujla,84,0.3952,1,218.0,0.995,0,0,0.7076
-76,UHV0ja0vhzU,What You Need,Tems,what you need---tems,84,0.3871,1,235.0,0.9523,0,0,0.6983
-77,AJm2PZjUjbg,WHISKEY WHISKEY (feat. Morgan Wallen),Moneybagg Yo,whiskey whiskey---moneybagg yo,84,0.379,1,162.0,0.8353,1,0,0.6779
-78,lJZaI_SQPK4,Libu-Libong Buwan (Uuwian),Kyle Raphael,libulibong buwan---kyle raphael,84,0.371,1,179.0,0.9277,0,0,0.689
-79,3igIAOJlJ2s,"Asalayavale (From ""Khalifa"")",Jakes Bejoy,asalayavale---jakes bejoy,83,0.3629,1,302.0,0.5162,0,0,0.6194
-80,_5-Dzam3jPU,Great Expectation,SIENNA SPIRO,great expectation---sienna spiro,83,0.3548,1,174.0,0.9037,0,0,0.6747
-81,fuBMrVffb84,petal,Ariana Grande,petal---ariana grande,83,0.3468,1,185.0,0.9523,1,0,0.6792
-82,wy7_PFy-ztQ,Like a Prayer,Josh Fawaz,like a prayer---josh fawaz,83,0.3387,1,131.0,0.6141,0,0,0.6257
-83,ZMGNAvNs_20,Heaven Baby (feat. ZAYN),Ayra Starr,heaven baby---ayra starr,82,0.3306,1,159.0,0.8161,0,0,0.6481
-84,g1zVw8drM5k,Whisper My Name,Drake,whisper my name---drake,82,0.3226,1,223.0,0.9869,1,0,0.6709
-85,hJSPG_oQvOk,ZEP (feat. Uncool MC),DJ Smallz,zep---dj smallz,82,0.3145,1,309.0,0.465,0,0,0.5898
-86,PKkks2by-ps,SNOKONOKO,Al Xapo,snokonoko---al xapo,82,0.3065,1,400.0,0.0596,0,0,0.5262
-87,mGsOHanQwxk,Na Para Bang,Mariah Deborah,na para bang---mariah deborah,82,0.2984,1,229.0,0.9722,0,0,0.6603
-88,up1F8Cl8Kbc,KIYAMAM,Sibel Can,kiyamam---sibel can,82,0.2903,1,147.0,0.7334,0,0,0.6216
-89,y9bfSmGdBTg,Coffee,Amrinder Gill,coffee---amrinder gill,81,0.2823,1,165.0,0.8537,0,0,0.6319
-90,SkHJ5ChXcDo,Mr. Know It All,Teddy Swims,mr know it all---teddy swims,80,0.2742,1,199.0,0.9906,0,0,0.6446
-91,3dSMi3Xl--E,ako ang bagyo,SHEAN,ako ang bagyo---shean,80,0.2661,1,274.0,0.7261,0,0,0.602
-92,j7_JnUyHw6A,Okayyy (feat. Doja Cat),Latto,okayyy---latto,80,0.2581,1,239.0,0.9364,1,0,0.6308
-93,xN__tAA5yfo,Head Movement,Ez Maestro,head movement---ez maestro,79,0.25,1,387.0,0.0865,1,0,0.4955
-94,B6ppp6WBCKg,"Hangova (From ""DC"")",Anirudh Ravichander,hangova---anirudh ravichander,79,0.2419,1,248.0,0.8933,0,0,0.6137
-95,d6caEKHc2E8,Amanxeba,Sami'Kay,amanxeba---samikay,79,0.2339,1,416.0,0.0363,0,0,0.4823
-96,ljuEhK7eMEI,"Thangame Thangame (From ""Idhayam Murali"")",Thaman S,thangame thangame---thaman s,79,0.2258,1,304.0,0.5014,0,0,0.5492
-97,-6JPWC6uIXs,All Over You (Remix),Deobi,all over you---deobi,78,0.2177,1,152.0,0.7689,0,0,0.5815
-98,HgrR6XtP5IE,Ama Baffalo Nama Elephant,LIMIT NALA,ama baffalo nama elephant---limit nala,78,0.2097,1,300.0,0.5311,0,0,0.5431
-99,7NjGG0wHyA4,ON MY MIND (feat. Real Boss),Gur Sidhu,on my mind---gur sidhu,78,0.2016,1,176.0,0.9136,0,0,0.5976
-100,kgqi8rgc-fU,Stofi Stofoza,PLG Chanty,stofi stofoza---plg chanty,77,0.1935,1,270.0,0.7548,0,0,0.5659
-101,ztTmfM1iQ18,Vuma,MENZI MUSIC,vuma---menzi music,77,0.1855,1,278.0,0.6968,0,0,0.5544
-102,UAbSqoYj6DY,Up Burukanga,Collo Blue,up burukanga---collo blue,77,0.1774,1,122.0,0.5461,0,0,0.529
-103,cCvLt6gqAIA,Babylon,Taylor Swift,babylon---taylor swift,77,0.1694,1,220.0,0.9922,0,0,0.5931
-104,B8e5U33YuMc,BETHII BETHII (feat. ANATHII DEEJAY & FROSTIYANO),Bello B,bethii bethii---bello b,76,0.1613,1,306.0,0.4868,0,0,0.5095
-105,Q2U8Qk80-Es,Wewe,King Saha,wewe---king saha,76,0.1532,1,178.0,0.9231,0,0,0.5721
-106,-tbgigaf0hM,Inaam,Jasleen Royal,inaam---jasleen royal,76,0.1452,1,179.0,0.9277,0,0,0.57
-107,iDYZvg8MrV4,Angela,John Blaq,angela---john blaq,75,0.1371,1,212.0,0.9997,0,0,0.5729
-108,4eyU67wF_q8,NGEKE (feat. Scotts Maphuma),N T S A K O XVI,ngeke---n t s a k o xvi,74,0.129,1,430.0,0.0228,0,0,0.4186
-109,dLAYG-TjnVQ,Majboor (Unplugged),Sheheryar Rehan,majboor---sheheryar rehan,74,0.121,1,154.0,0.7827,0,0,0.5298
-110,fT1z5vnXAuk,Strateng (feat. Rabbit & Dr Martin),Dj Karri,strateng---dj karri,73,0.1129,1,387.0,0.0865,0,0,0.4175
-111,cMXhPDFQQao,MIX LO NUEVO 2026,Previa & Fiesta,mix lo nuevo 2026---previa fiesta,72,0.1048,1,1858.0,0.0,0,0,0.3967
-112,B7oK09BPenM,"BELE (feat. Vetkuk, Sheshy, Jaiva Sox & Druza)",Mahoota,bele---mahoota,72,0.0968,1,361.0,0.1684,1,0,0.4191
-113,edz-ttL1Kck,Ngiswele imilomo,Vystor X,ngiswele imilomo---vystor x,72,0.0887,1,394.0,0.071,0,0,0.4017
-114,0nonaahPP28,Ultimate Bollywood Dance Celebration Mix(Remix By Kedrock),Yo Yo Honey Singh,ultimate bollywood dance celebration mix---yo yo honey singh,70,0.0806,1,587.0,0.0,0,0,0.3782
-115,syIYBxJs6H8,Gundi,Mimi kampala,gundi---mimi kampala,68,0.0726,0,125.0,0.5687,0,0,0.4507
-116,bTjtSxwy6uA,ULTRA BEATS (BASS BOOSTED CLUB MIX 2026),ULTRA BEATS MUSIC,ultra beats---ultra beats music,66,0.0645,0,2417.0,0.0,0,0,0.3526
-117,8lGpmDxT98o,Top Hits 2026 Best English Songs 2026 -Trending Music 2026 New Pop & Latest Pop Songs,Lumivox,top hits 2026 best english songs 2026 trending music 2026 new pop latest pop songs---lumivox,58,0.0565,0,1329.0,0.0,0,0,0.3098
-118,ncpXW2YpdnE,New R&B 2026 Songs – R&B Album Mix 2026 – Bedroom,KaYeN,new rb 2026 songs rb album mix 2026 bedroom---kayen,58,0.0484,0,2624.0,0.0,0,0,0.3069
-119,vxb3kN32x_M,Pop Hits 2026 Playlist Hyperparty vibes,Hidden Tunes,pop hits 2026 playlist hyperparty vibes---hidden tunes,55,0.0403,0,5143.0,0.0,0,0,0.2891
-120,mIJ0vv4Men8,DJ Party Mix 2026 l Best EDM Dance Hits | Ultimate Gym & Workout Playlist,DJ Pissek,dj party mix 2026 l best edm dance hits---dj pissek,55,0.0323,0,7813.0,0.0,0,0,0.2863
-121,EHv-thkrwyg,Top 100 Songs 2026 (Billboard 2026 Top 100 & Top Hits),ELIE.D,top 100 songs 2026---elied,54,0.0242,0,3621.0,0.0,0,0,0.2785
-122,BKcV7VkpWv0,Top Hits 2026 (New Popular Songs 2026 Best English Songs Best Music),Lumivox,top hits 2026---lumivox,54,0.0161,0,872.0,0.0,0,0,0.2756
-123,8jnJtL-_lBc,Top Hits 2026 Music 2026 New Songs,Lumivox,top hits 2026 music 2026 new songs---lumivox,52,0.0081,0,1306.0,0.0,0,0,0.2628
-124,NSP_kEaHjNk,Burning All Night Trending Pop Hits 2026,Luy Sokmean,burning all night trending pop hits 2026---luy sokmean,52,0.0,0,290.0,0.6065,0,0,0.351
+1,Kx7B-XvmFtE,Believer,Imagine Dragons,believer---imagine dragons,98,0.9918,2,205.0,0.998,0,1,1.0
+2,r7Rn4ryE_w8,Sunflower (Spider-Man: Into the Spider-Verse),Post Malone,sunflower---post malone,97,0.9836,2,159.0,0.8161,0,1,0.9917
+3,rJ0D1GbDq1Q,Let Me Love You,DJ Snake,let me love you---dj snake,97,0.9754,2,206.0,0.9988,0,1,1.0
+4,J7p4bzqLvCw,Blinding Lights,The Weeknd,blinding lights---the weeknd,96,0.9672,2,202.0,0.995,0,1,1.0
+5,3_g2un5M350,Starboy,The Weeknd,starboy---the weeknd,96,0.959,2,231.0,0.9661,0,1,1.0
+6,JucvYrdSIcM,That's What I Like,Bruno Mars,thats what i like---bruno mars,96,0.9508,2,207.0,0.9993,0,1,1.0
+7,RmYCOm4ehKs,Save Your Tears,The Weeknd,save your tears---the weeknd,96,0.9426,2,216.0,0.9972,0,1,0.9995
+8,vTMAa6zZ7jY,7 Years,Lukas Graham,7 years---lukas graham,96,0.9344,2,238.0,0.9406,0,1,0.9881
+9,9_bTl2vvYQg,Golden,HUNTR/X,golden---huntrx,96,0.9262,2,195.0,0.9826,0,1,0.9916
+10,7uSj-x6EIUE,"Dilbar (From ""Satyameva Jayate"")",Neha Kakkar,dilbar---neha kakkar,96,0.918,2,185.0,0.9523,0,0,0.9441
+11,XfEMj-z3TtA,STAY,The Kid LAROI,stay---the kid laroi,95,0.9098,2,142.0,0.6968,0,1,0.9379
+12,9kznlAwE-8o,Mockingbird,Eminem,mockingbird---eminem,95,0.9016,2,251.0,0.8769,1,0,0.9221
+13,aWkPBCF8rFU,Beauty And A Beat,Justin Bieber,beauty and a beat---justin bieber,94,0.8934,2,228.0,0.975,0,1,0.9689
+14,UWn9RdueB7E,Gata Only,FloyyMenor,gata only---floyymenor,94,0.8852,2,222.0,0.9888,0,1,0.9681
+15,ge4M2dVBgTw,Saiyaara (Movie: Saiyaara),Faheem Abdullah,saiyaara---faheem abdullah,93,0.877,2,371.0,0.132,0,1,0.8318
+16,RG-D4bcg54s,Lush Life,Zara Larsson,lush life---zara larsson,93,0.8689,2,202.0,0.995,0,1,0.9584
+17,l6_w3887Rwo,Tennessee Whiskey,Chris Stapleton,tennessee whiskey---chris stapleton,93,0.8607,2,294.0,0.5762,0,0,0.8527
+18,Gayw5AQvWcQ,"Shararat (From ""Dhurandhar"")",Shashwat Sachdev,shararat---shashwat sachdev,92,0.8525,2,225.0,0.9826,0,1,0.9458
+19,eXkHvT--DBU,Zaalima,Arijit Singh,zaalima---arijit singh,92,0.8443,2,300.0,0.5311,0,1,0.8752
+20,i1o1p_DD6TU,"Gehra Hua (From ""Dhurandhar"")",Shashwat Sachdev,gehra hua---shashwat sachdev,92,0.8361,2,363.0,0.1606,0,1,0.8167
+21,WMK3JXG3Fx0,Infinity,Jaymes Young,infinity---jaymes young,92,0.8279,2,238.0,0.9406,0,1,0.9309
+22,aykb9pGfTR4,Copines,Aya Nakamura,copines---aya nakamura,92,0.8197,2,172.0,0.8933,0,1,0.9209
+23,ZSRzCbpIxZo,Snowman,Sia,snowman---sia,92,0.8115,2,166.0,0.8596,0,1,0.913
+24,TR19QSL7WuQ,Ordinary,Alex Warren,ordinary---alex warren,92,0.8033,2,187.0,0.9595,0,1,0.9251
+25,WqHzTIjoooQ,Udaarian,Satinder Sartaaj,udaarian---satinder sartaaj,92,0.7951,2,343.0,0.2511,0,0,0.776
+26,zAiIgYOH4Ys,KALYANI (Remix),ARJN,kalyani---arjn,91,0.7869,2,270.0,0.7548,0,1,0.8836
+27,7nVctvQVz0U,The Fate of Ophelia,Taylor Swift,the fate of ophelia---taylor swift,91,0.7787,2,227.0,0.9777,0,1,0.9142
+28,6xzN8Nt0Pok,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,i wanna dance with somebody---whitney houston,91,0.7705,2,292.0,0.5914,0,1,0.8534
+29,f419vqAt8PU,"Ishq (From ""Lost;Found"")",Faheem Abdullah,ishq---faheem abdullah,91,0.7623,2,229.0,0.9722,0,1,0.9076
+30,tNc2coVC2aw,Sahiba,Aditya Rikhari,sahiba---aditya rikhari,91,0.7541,2,191.0,0.9722,0,0,0.8648
+31,kyqJ_FId-_w,Bairan,Banjaare,bairan---banjaare,91,0.7459,2,151.0,0.7619,0,0,0.8303
+32,DPaqlPFznBI,A Bar Song (Tipsy),Shaboozey,a bar song---shaboozey,90,0.7377,2,172.0,0.8933,0,1,0.8822
+33,3zh9Wb1KuW8,Shinunoga E-Wa,Fujii Kaze,shinunoga ewa---fujii kaze,90,0.7295,2,186.0,0.956,0,1,0.8887
+34,Ht2O3xYjJik,Kiss It Better,Rihanna,kiss it better---rihanna,90,0.7213,2,254.0,0.8596,0,1,0.8714
+35,tOaizzQG8Cw,"Pavazha Malli (From ""Think Indie"")",Sai Abhyankkar,pavazha malli---sai abhyankkar,89,0.7131,2,253.0,0.8655,0,1,0.8644
+36,BU5kkhpgLz8,"Deewaniyat (From ""Ek Deewane Ki Deewaniyat"") (Original Motion Picture Soundtrack)",Vishal Mishra,deewaniyat---vishal mishra,89,0.7049,2,258.0,0.8353,0,1,0.857
+37,6qI-va1F5ck,Dreamers [Music from the FIFA World Cup Qatar 2022 Official Soundtrack],Jung Kook,dreamers---jung kook,89,0.6967,2,202.0,0.995,0,1,0.8781
+38,ZB0amc1TZ3Y,NO BATIDÃO,ZXKAI,no batido---zxkai,89,0.6885,2,90.0,0.3247,1,0,0.7347
+39,xukbqwRuN5w,Choosin' Texas,Ella Langley,choosin texas---ella langley,88,0.6803,2,232.0,0.9629,0,1,0.8625
+40,vOfyxPRunFM,Animal,KATSEYE,animal---katseye,88,0.6721,2,159.0,0.8161,0,1,0.8376
+41,qZTVU04UOO4,SWIM,BTS,swim---bts,88,0.6639,2,160.0,0.8226,0,1,0.8358
+42,lbEtG0ZjyJA,"Aaya Sher (From ""The Paradise"") (Telugu)",Anirudh Ravichander,aaya sher---anirudh ravichander,88,0.6557,2,287.0,0.6293,0,0,0.7639
+43,5F28ye50-Kc,Teh Hijau,Tulus,teh hijau---tulus,87,0.6475,2,213.0,0.9993,0,1,0.8515
+44,JCcUifiu3UU,Opalite,Taylor Swift,opalite---taylor swift,87,0.6393,2,236.0,0.9486,0,1,0.841
+45,UmBNAt4xMSE,Sesi Potret (feat. Ari Lesmana),eńau,sesi potret---eau,87,0.6311,2,243.0,0.9184,0,1,0.8336
+46,XSTTBVFiObg,"Aura 10/10 (From ""Meesaya Murukku 2"")",Hiphop Tamizha,aura 1010---hiphop tamizha,87,0.623,2,130.0,0.6065,0,0,0.744
+47,8qNUnJlUOJA,Guzarish,Satinder Sartaaj,guzarish---satinder sartaaj,87,0.6148,2,289.0,0.6141,0,0,0.7423
+48,TQqBjSAK52s,Ishq Hai,Anurag Saikia,ishq hai---anurag saikia,87,0.6066,2,313.0,0.4366,0,0,0.7128
+49,P4UnrmPFPA4,"Naal Nachna (From ""Dhurandhar"")",Shashwat Sachdev,naal nachna---shashwat sachdev,87,0.5984,2,156.0,0.7963,0,0,0.7639
+50,a58xaPrYhcQ,YAMA,DYSTINCT,yama---dystinct,87,0.5902,2,160.0,0.8226,0,0,0.765
+51,_gyultVTesk,2.0,BTS,20---bts,86,0.582,2,235.0,0.9523,0,1,0.8165
+52,4-LSGXUR6Tg,Bangles,Sanju Rathod,bangles---sanju rathod,86,0.5738,2,212.0,0.9997,0,0,0.7808
+53,xTvyyoF_LZY,Shape of You,Ed Sheeran,shape of you---ed sheeran,85,0.5656,2,210.0,1.0,0,1,0.813
+54,cfhwSpSDA9c,Unstoppable,Sia,unstoppable---sia,85,0.5574,2,210.0,1.0,0,1,0.8101
+55,n9qQiuwBywU,Humnava Mere,Jubin Nautiyal,humnava mere---jubin nautiyal,85,0.5492,2,210.0,1.0,0,1,0.8072
+56,LRPGqNeav_M,Titanium (feat. Sia),David Guetta,titanium---david guetta,85,0.541,2,210.0,1.0,0,1,0.8043
+57,YhK2NwPIdt4,Young Dumb & Broke,Khalid,young dumb broke---khalid,85,0.5328,2,210.0,1.0,0,1,0.8015
+58,duOH5cKyS2A,"Lutt Le Gaya (From ""Dhurandhar"")",Shashwat Sachdev,lutt le gaya---shashwat sachdev,85,0.5246,2,210.0,1.0,0,1,0.7986
+59,-BJt4fCAtZE,Arz Kiya Hai | Coke Studio Bharat,Anuv Jain,arz kiya hai---anuv jain,85,0.5164,2,210.0,1.0,0,1,0.7957
+60,ndHnHIgQxys,Базовый минимум,SABI,---sabi,85,0.5082,2,210.0,1.0,0,1,0.7929
+61,H9MnCXG9zhg,Ain't No Love In Oklahoma (From Twisters: The Album),Luke Combs,aint no love in oklahoma---luke combs,85,0.5,2,210.0,1.0,0,1,0.79
+62,_gyultVTesk,BTS (방탄소년단) '2.0' Official MV,HYBE LABELS,bts 20 official mv---hybe labels,85,0.4918,2,210.0,1.0,0,1,0.7871
+63,IxJjY5T9yag,The Box,Roddy Ricch,the box---roddy ricch,85,0.4836,2,210.0,1.0,0,1,0.7843
+64,5HZ7QBnMX34,Smack That,Akon,smack that---akon,85,0.4754,2,210.0,1.0,0,1,0.7814
+65,r7zTKRonHXM,Closer,The Chainsmokers,closer---the chainsmokers,85,0.4672,2,210.0,1.0,0,1,0.7785
+66,nXrFeFW0YoM,LAAVAN,Jasmine Sandlas,laavan---jasmine sandlas,85,0.459,2,186.0,0.956,0,0,0.729
+67,nyNm-dVBMoo,Ain't In LA,ADÉLA,aint in la---adla,85,0.4508,2,185.0,0.9523,1,0,0.7256
+68,SBOwcGnwuKM,Udi Udi,Aneesh,udi udi---aneesh,85,0.4426,2,162.0,0.8353,0,0,0.7052
+69,FYf0PLw0Sqo,Marilag,Dionela,marilag---dionela,85,0.4344,2,158.0,0.8096,0,0,0.6985
+70,fImgNQqBxOA,Jackpot,Cheema Y,jackpot---cheema y,85,0.4262,2,176.0,0.9136,0,0,0.7112
+71,v1Xz2upWoHQ,Shela,Sam Deep,shela---sam deep,84,0.418,1,380.0,0.1046,0,0,0.582
+72,UHV0ja0vhzU,What You Need,Tems,what you need---tems,84,0.4098,1,235.0,0.9523,0,0,0.7063
+73,1gcG6j_RD1k,Aarzu,Noor,aarzu---noor,84,0.4016,1,188.0,0.9629,0,0,0.705
+74,iBUnDct2YGw,5-7,Karan Aujla,57---karan aujla,84,0.3934,1,155.0,0.7895,0,0,0.6761
+75,ufCaQrNCUC4,Ashke,Karan Aujla,ashke---karan aujla,84,0.3852,1,218.0,0.995,0,0,0.7041
+76,AJm2PZjUjbg,WHISKEY WHISKEY (feat. Morgan Wallen),Moneybagg Yo,whiskey whiskey---moneybagg yo,84,0.377,1,162.0,0.8353,1,0,0.6772
+77,lJZaI_SQPK4,Libu-Libong Buwan (Uuwian),Kyle Raphael,libulibong buwan---kyle raphael,84,0.3689,1,179.0,0.9277,0,0,0.6883
+78,V4aDJ4kiSNw,Amsham - അംശം,Aksomaniac,amsham---aksomaniac,83,0.3607,1,282.0,0.667,0,0,0.6413
+79,3igIAOJlJ2s,"Asalayavale (From ""Khalifa"")",Jakes Bejoy,asalayavale---jakes bejoy,83,0.3525,1,302.0,0.5162,0,0,0.6158
+80,P7VgXIZSN_w,stupid song,Olivia Rodrigo,stupid song---olivia rodrigo,83,0.3443,1,210.0,1.0,0,0,0.6855
+81,_5-Dzam3jPU,Great Expectation,SIENNA SPIRO,great expectation---sienna spiro,83,0.3361,1,174.0,0.9037,0,0,0.6682
+82,fuBMrVffb84,petal,Ariana Grande,petal---ariana grande,83,0.3279,1,185.0,0.9523,1,0,0.6726
+83,wy7_PFy-ztQ,Like a Prayer,Josh Fawaz,like a prayer---josh fawaz,83,0.3197,1,131.0,0.6141,0,0,0.619
+84,ZMGNAvNs_20,Heaven Baby (feat. ZAYN),Ayra Starr,heaven baby---ayra starr,82,0.3115,1,159.0,0.8161,0,0,0.6414
+85,g1zVw8drM5k,Whisper My Name,Drake,whisper my name---drake,82,0.3033,1,223.0,0.9869,1,0,0.6642
+86,PKkks2by-ps,SNOKONOKO,Al Xapo,snokonoko---al xapo,82,0.2951,1,400.0,0.0596,0,0,0.5222
+87,mGsOHanQwxk,Na Para Bang,Mariah Deborah,na para bang---mariah deborah,82,0.2869,1,229.0,0.9722,0,0,0.6562
+88,up1F8Cl8Kbc,KIYAMAM,Sibel Can,kiyamam---sibel can,82,0.2787,1,147.0,0.7334,0,0,0.6176
+89,BVO-qMos5jY,WA WA WA FUNK,ZAYLO,wa wa wa funk---zaylo,81,0.2705,1,97.0,0.3688,0,0,0.555
+90,y9bfSmGdBTg,Coffee,Amrinder Gill,coffee---amrinder gill,81,0.2623,1,165.0,0.8537,0,0,0.6249
+91,SkHJ5ChXcDo,Mr. Know It All,Teddy Swims,mr know it all---teddy swims,80,0.2541,1,199.0,0.9906,0,0,0.6375
+92,5yr-r7mD_Io,MONTAGEM URANIUM (Slowed),ZAYLO,montagem uranium---zaylo,80,0.2459,1,100.0,0.3886,0,0,0.5444
+93,AMk786WeXDE,Be By You,Luke Combs,be by you---luke combs,80,0.2377,1,198.0,0.9888,0,0,0.6315
+94,j7_JnUyHw6A,Okayyy (feat. Doja Cat),Latto,okayyy---latto,80,0.2295,1,239.0,0.9364,1,0,0.6208
+95,xN__tAA5yfo,Head Movement,Ez Maestro,head movement---ez maestro,79,0.2213,1,387.0,0.0865,1,0,0.4854
+96,B6ppp6WBCKg,"Hangova (From ""DC"")",Anirudh Ravichander,hangova---anirudh ravichander,79,0.2131,1,248.0,0.8933,0,0,0.6036
+97,d6caEKHc2E8,Amanxeba,Sami'Kay,amanxeba---samikay,79,0.2049,1,416.0,0.0363,0,0,0.4722
+98,-6JPWC6uIXs,All Over You (Remix),Deobi,all over you---deobi,78,0.1967,1,152.0,0.7689,0,0,0.5742
+99,6rxhfEw1TnA,Jogodo,Wizkid,jogodo---wizkid,78,0.1885,1,189.0,0.9661,0,0,0.6009
+100,HgrR6XtP5IE,Ama Baffalo Nama Elephant,LIMIT NALA,ama baffalo nama elephant---limit nala,78,0.1803,1,300.0,0.5311,0,0,0.5328
+101,6yUjcSTv_C4,Refugee,Jordan Sandhu,refugee---jordan sandhu,78,0.1721,1,149.0,0.7477,0,0,0.5624
+102,7NjGG0wHyA4,ON MY MIND (feat. Real Boss),Gur Sidhu,on my mind---gur sidhu,78,0.1639,1,176.0,0.9136,0,0,0.5844
+103,kgqi8rgc-fU,Stofi Stofoza,PLG Chanty,stofi stofoza---plg chanty,77,0.1557,1,270.0,0.7548,0,0,0.5527
+104,ztTmfM1iQ18,Vuma,MENZI MUSIC,vuma---menzi music,77,0.1475,1,278.0,0.6968,0,0,0.5411
+105,cCvLt6gqAIA,Babylon,Taylor Swift,babylon---taylor swift,77,0.1393,1,220.0,0.9922,0,0,0.5826
+106,_gOlaAWijgo,Gira Gira,Vasuki Vaibhav,gira gira---vasuki vaibhav,76,0.1311,1,211.0,0.9999,0,0,0.5759
+107,Q2U8Qk80-Es,Wewe,King Saha,wewe---king saha,76,0.123,1,178.0,0.9231,0,0,0.5615
+108,eIeIkZ5Li88,God Mode Begins,Sai Abhyankkar,god mode begins---sai abhyankkar,76,0.1148,1,56.0,0.1568,0,0,0.4437
+109,-tbgigaf0hM,Inaam,Jasleen Royal,inaam---jasleen royal,76,0.1066,1,179.0,0.9277,0,0,0.5565
+110,4eyU67wF_q8,NGEKE (feat. Scotts Maphuma),N T S A K O XVI,ngeke---n t s a k o xvi,74,0.0984,1,430.0,0.0228,0,0,0.4079
+111,dLAYG-TjnVQ,Majboor (Unplugged),Sheheryar Rehan,majboor---sheheryar rehan,74,0.0902,1,154.0,0.7827,0,0,0.519
+112,edz-ttL1Kck,Ngiswele imilomo,Vystor X,ngiswele imilomo---vystor x,72,0.082,1,394.0,0.071,0,0,0.3993
+113,B7oK09BPenM,"BELE (feat. Vetkuk, Sheshy, Jaiva Sox & Druza)",Mahoota,bele---mahoota,72,0.0738,1,361.0,0.1684,1,0,0.4111
+114,P52CuGgQ6rk,Baddie II,Shannon,baddie ii---shannon,70,0.0656,1,195.0,0.9826,0,0,0.5203
+115,0nonaahPP28,Ultimate Bollywood Dance Celebration Mix(Remix By Kedrock),Yo Yo Honey Singh,ultimate bollywood dance celebration mix---yo yo honey singh,70,0.0574,1,587.0,0.0,0,0,0.3701
+116,syIYBxJs6H8,Gundi,Mimi kampala,gundi---mimi kampala,68,0.0492,0,125.0,0.5687,0,0,0.4425
+117,8lGpmDxT98o,Top Hits 2026 Best English Songs 2026 -Trending Music 2026 New Pop & Latest Pop Songs,Lumivox,top hits 2026 best english songs 2026 trending music 2026 new pop latest pop songs---lumivox,58,0.041,0,1329.0,0.0,0,0,0.3043
+118,vxb3kN32x_M,Pop Hits 2026 Playlist Hyperparty vibes,Hidden Tunes,pop hits 2026 playlist hyperparty vibes---hidden tunes,55,0.0328,0,5143.0,0.0,0,0,0.2865
+119,EHv-thkrwyg,Top 100 Songs 2026 (Billboard 2026 Top 100 & Top Hits),ELIE.D,top 100 songs 2026---elied,54,0.0246,0,3621.0,0.0,0,0,0.2786
+120,BKcV7VkpWv0,Top Hits 2026 (New Popular Songs 2026 Best English Songs Best Music),Lumivox,top hits 2026---lumivox,54,0.0164,0,872.0,0.0,0,0,0.2757
+121,NSP_kEaHjNk,Burning All Night Trending Pop Hits 2026,Luy Sokmean,burning all night trending pop hits 2026---luy sokmean,52,0.0082,0,290.0,0.6065,0,0,0.3538
+122,Rd5waGZv-sE,Heartbeat On Fire Global Pop Hits 2026 Trending,Luy Sokmean,heartbeat on fire global pop hits 2026 trending---luy sokmean,52,0.0,0,341.0,0.2617,0,0,0.2993
