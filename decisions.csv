@@ -1,11 +1,11 @@
 action,track_id,set_video_id,track_name,artist,cluster,popularity,reason
-REMOVE,BU5kkhpgLz8,UExRWjJiUjVKMHlEWS5FMUU5ODU1MDE0RTk1Q0Ew,"Deewaniyat (From ""Ek Deewane Ki Deewaniyat"") (Original Motion Picture Soundtrack)",Vishal Mishra,1,85,DROPPED_FROM_TOP_50
-REMOVE,YALvuUpY_b0,UExRWjJiUjVKMHlEWS41ODJDREU4NjNDRTM2QkNC,"Apna Bana Le (From ""Bhediya"")",Arijit Singh,1,85,DROPPED_FROM_TOP_50
-REMOVE,XtZTpxnrHAc,UExRWjJiUjVKMHlEWS5FRjZBRjlFMTZFQkZCNzE5,"Aaj Ki Raat (From ""Stree 2"")",Sachin-Jigar,1,85,DROPPED_FROM_TOP_50
-REMOVE,Pi3_Zs-oRUo,UExRWjJiUjVKMHlEWS44NEFDRUNBRDQwODFGNEU1,Till I Collapse,Eminem,1,85,DROPPED_FROM_TOP_50
-REMOVE,-BJt4fCAtZE,UExRWjJiUjVKMHlEWS41QUU4MjI2RjNBNjFENEY3,Arz Kiya Hai | Coke Studio Bharat,Anuv Jain,1,85,DROPPED_FROM_TOP_50
-ADD,Xx1SrbxH1JU,,Not Like Us,Kendrick Lamar,1,93,NEW_QUALIFIER
-ADD,HZbsLxL7GeM,,Dandelions,Ruth B.,1,91,NEW_QUALIFIER
-ADD,XVveECQmiAk,,luther,Kendrick Lamar,1,90,NEW_QUALIFIER
-ADD,DZhNgVyIrHw,,All My Life (feat. J. Cole),Lil Durk,1,89,NEW_QUALIFIER
-ADD,vTIQu2NFXC8,,Residuals,Chris Brown,1,89,NEW_QUALIFIER
+REMOVE,7nVctvQVz0U,UExRWjJiUjVKMHlEWS4wMDFGNzBEOTU4Q0Y1Q0RG,The Fate of Ophelia,Taylor Swift,2,85,DROPPED_FROM_TOP_50
+REMOVE,WKZO-CWeOVA,UExRWjJiUjVKMHlEWS42NjBGMkRFNDcwMjM2NzYx,BIRDS OF A FEATHER,Billie Eilish,2,85,DROPPED_FROM_TOP_50
+REMOVE,48ydDUQ16RE,UExRWjJiUjVKMHlEWS44QUE0MzNDRkM4RjA0Njcy,Unforgettable,French Montana,2,85,DROPPED_FROM_TOP_50
+REMOVE,IcLdJ93eP18,UExRWjJiUjVKMHlEWS41MkJFMDEwMDIxMkRDREQ3,"Yeshanagula (From ""The Paradise"") (Telugu)",Anirudh Ravichander,2,85,DROPPED_FROM_TOP_50
+REMOVE,IaLk90h1-oo,UExRWjJiUjVKMHlEWS4xODVDRjcwQzY3NkIxNjYz,Barsaat,Banjaare,2,85,DROPPED_FROM_TOP_50
+ADD,vTMAa6zZ7jY,,7 Years,Lukas Graham,2,96,NEW_QUALIFIER
+ADD,OsfAnsMY21M,,Levitating,Dua Lipa,2,95,NEW_QUALIFIER
+ADD,ruqsS9BE1wY,,Go Crazy,Chris Brown,2,90,NEW_QUALIFIER
+ADD,duOH5cKyS2A,,"Lutt Le Gaya (From ""Dhurandhar"")",Shashwat Sachdev,2,89,NEW_QUALIFIER
+ADD,UmBNAt4xMSE,,Sesi Potret (feat. Ari Lesmana),eńau,2,88,NEW_QUALIFIER
