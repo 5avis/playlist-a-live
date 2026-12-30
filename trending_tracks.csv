@@ -1,122 +1,127 @@
 rank,track_id,track_name,artist,clean_key,popularity,duration_sec,explicit,in_playlist
-1,_GWKkqNoyEA,Counting Stars,OneRepublic,counting stars---onerepublic,98,258,0,1
-2,r7zTKRonHXM,Closer,The Chainsmokers,closer---the chainsmokers,98,246,0,1
-3,6eW99oNNRvI,"Love Me Like You Do (From ""Fifty Shades Of Grey"")",Ellie Goulding,love me like you do---ellie goulding,97,253,0,1
+1,xTvyyoF_LZY,Shape of You,Ed Sheeran,shape of you---ed sheeran,99,234,0,0
+2,6eW99oNNRvI,"Love Me Like You Do (From ""Fifty Shades Of Grey"")",Ellie Goulding,love me like you do---ellie goulding,97,253,0,1
+3,r7Rn4ryE_w8,Sunflower (Spider-Man: Into the Spider-Verse),Post Malone,sunflower---post malone,97,159,0,0
 4,J7p4bzqLvCw,Blinding Lights,The Weeknd,blinding lights---the weeknd,96,202,0,1
 5,3_g2un5M350,Starboy,The Weeknd,starboy---the weeknd,96,231,0,1
-6,RmYCOm4ehKs,Save Your Tears,The Weeknd,save your tears---the weeknd,96,216,0,1
-7,vTMAa6zZ7jY,7 Years,Lukas Graham,7 years---lukas graham,96,238,0,1
+6,gDRL47NzG5o,On The Floor (Radio Edit),Jennifer Lopez,on the floor---jennifer lopez,96,231,0,1
+7,bykSx6ewuac,In Da Club,50 Cent,in da club---50 cent,96,194,1,0
 8,FrsOnNxIrg8,God's Plan,Drake,gods plan---drake,95,199,0,1
-9,9kznlAwE-8o,Mockingbird,Eminem,mockingbird---eminem,95,251,0,1
-10,XfEMj-z3TtA,STAY,The Kid LAROI,stay---the kid laroi,95,142,0,1
-11,cfhwSpSDA9c,Unstoppable,Sia,unstoppable---sia,95,218,0,0
-12,OsfAnsMY21M,Levitating,Dua Lipa,levitating---dua lipa,95,204,0,0
-13,aWkPBCF8rFU,Beauty And A Beat,Justin Bieber,beauty and a beat---justin bieber,94,228,0,1
-14,XDjB9E3YtUE,Heat Waves,Glass Animals,heat waves---glass animals,94,239,0,1
-15,OIPmhkzN2ug,I Gotta Feeling,The Black Eyed Peas,i gotta feeling---the black eyed peas,94,290,0,1
-16,lFQdcPTTzSg,Dai Dai,Shakira,dai dai---shakira,94,224,0,0
-17,KSgKKSny0Qo,Summer,Calvin Harris,summer---calvin harris,94,223,0,0
-18,R1kOdTm9FBk,Party In The U.S.A.,Miley Cyrus,party in the usa---miley cyrus,93,203,0,1
-19,RG-D4bcg54s,Lush Life,Zara Larsson,lush life---zara larsson,93,202,0,1
-20,kIft-LUHHVA,Espresso,Sabrina Carpenter,espresso---sabrina carpenter,93,176,0,1
-21,ge4M2dVBgTw,Saiyaara (Movie: Saiyaara),Faheem Abdullah,saiyaara---faheem abdullah,93,371,0,0
-22,uUL8a7eJCk8,Low (feat. T-Pain),Flo Rida,low---flo rida,93,232,0,0
-23,Gayw5AQvWcQ,"Shararat (From ""Dhurandhar"")",Shashwat Sachdev,shararat---shashwat sachdev,92,225,0,1
-24,aykb9pGfTR4,Copines,Aya Nakamura,copines---aya nakamura,92,172,0,1
-25,YALvuUpY_b0,"Apna Bana Le (From ""Bhediya"")",Arijit Singh,apna bana le---arijit singh,92,262,0,1
-26,TR19QSL7WuQ,Ordinary,Alex Warren,ordinary---alex warren,92,187,0,1
-27,i1o1p_DD6TU,"Gehra Hua (From ""Dhurandhar"")",Shashwat Sachdev,gehra hua---shashwat sachdev,92,363,0,0
-28,tNc2coVC2aw,Sahiba,Aditya Rikhari,sahiba---aditya rikhari,91,191,0,1
-29,cc4og_BpscM,Wavin'  Flag (Coca-Cola® Celebration Mix),K'NAAN,wavin flag---knaan,91,213,0,1
-30,Ha4fSclVanI,Jhol,Maanu,jhol---maanu,91,266,0,1
-31,4FqGpT3yhUI,Replay,Iyaz,replay---iyaz,91,183,0,1
-32,6xzN8Nt0Pok,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,i wanna dance with somebody---whitney houston,91,292,0,0
-33,DPaqlPFznBI,A Bar Song (Tipsy),Shaboozey,a bar song---shaboozey,90,172,0,1
-34,rVqcPUQ2YXI,"Aasa Kooda (From ""Think Indie"")",Sai Abhyankkar,aasa kooda---sai abhyankkar,90,216,0,1
-35,AxN0RjNx6WM,"Jaiye Sajana (From ""Dhurandhar The Revenge"")",Shashwat Sachdev,jaiye sajana---shashwat sachdev,90,180,0,1
-36,3zh9Wb1KuW8,死ぬのがいいわ - Shinunoga E-Wa,Fujii Kaze,shinunoga ewa---fujii kaze,90,186,0,0
-37,AOz9V0NhJe8,That’s So True,Gracie Abrams,thats so true---gracie abrams,89,167,0,1
-38,qZTVU04UOO4,SWIM,BTS,swim---bts,89,160,0,0
-39,xukbqwRuN5w,Choosin' Texas,Ella Langley,choosin texas---ella langley,89,232,0,0
-40,BU5kkhpgLz8,"Deewaniyat (From ""Ek Deewane Ki Deewaniyat"") (Original Motion Picture Soundtrack)",Vishal Mishra,deewaniyat---vishal mishra,89,258,0,0
-41,UgpIk0v8Z2g,Car's Outside,James Arthur,cars outside---james arthur,89,249,0,0
+9,cfhwSpSDA9c,Unstoppable,Sia,unstoppable---sia,95,218,0,1
+10,OsfAnsMY21M,Levitating,Dua Lipa,levitating---dua lipa,95,204,0,1
+11,aWkPBCF8rFU,Beauty And A Beat,Justin Bieber,beauty and a beat---justin bieber,94,228,0,1
+12,lFQdcPTTzSg,Dai Dai,Shakira,dai dai---shakira,94,224,0,1
+13,YhK2NwPIdt4,Young Dumb & Broke,Khalid,young dumb broke---khalid,94,203,0,0
+14,IxJjY5T9yag,The Box,Roddy Ricch,the box---roddy ricch,94,197,1,0
+15,R1kOdTm9FBk,Party In The U.S.A.,Miley Cyrus,party in the usa---miley cyrus,93,203,0,1
+16,RG-D4bcg54s,Lush Life,Zara Larsson,lush life---zara larsson,93,202,0,1
+17,kIft-LUHHVA,Espresso,Sabrina Carpenter,espresso---sabrina carpenter,93,176,0,1
+18,uUL8a7eJCk8,Low (feat. T-Pain),Flo Rida,low---flo rida,93,232,0,1
+19,ge4M2dVBgTw,Saiyaara (Movie: Saiyaara),Faheem Abdullah,saiyaara---faheem abdullah,93,371,0,1
+20,Gayw5AQvWcQ,"Shararat (From ""Dhurandhar"")",Shashwat Sachdev,shararat---shashwat sachdev,92,225,0,1
+21,YALvuUpY_b0,"Apna Bana Le (From ""Bhediya"")",Arijit Singh,apna bana le---arijit singh,92,262,0,1
+22,TR19QSL7WuQ,Ordinary,Alex Warren,ordinary---alex warren,92,187,0,1
+23,i1o1p_DD6TU,"Gehra Hua (From ""Dhurandhar"")",Shashwat Sachdev,gehra hua---shashwat sachdev,92,363,0,1
+24,tNc2coVC2aw,Sahiba,Aditya Rikhari,sahiba---aditya rikhari,91,191,0,1
+25,Ha4fSclVanI,Jhol,Maanu,jhol---maanu,91,266,0,1
+26,7nVctvQVz0U,The Fate of Ophelia,Taylor Swift,the fate of ophelia---taylor swift,91,227,0,0
+27,HZbsLxL7GeM,Dandelions,Ruth B.,dandelions---ruth b,91,234,0,0
+28,DPaqlPFznBI,A Bar Song (Tipsy),Shaboozey,a bar song---shaboozey,90,172,0,1
+29,rVqcPUQ2YXI,"Aasa Kooda (From ""Think Indie"")",Sai Abhyankkar,aasa kooda---sai abhyankkar,90,216,0,1
+30,AxN0RjNx6WM,"Jaiye Sajana (From ""Dhurandhar The Revenge"")",Shashwat Sachdev,jaiye sajana---shashwat sachdev,90,180,0,1
+31,3zh9Wb1KuW8,Shinunoga E-Wa,Fujii Kaze,shinunoga ewa---fujii kaze,90,186,0,1
+32,Ht2O3xYjJik,Kiss It Better,Rihanna,kiss it better---rihanna,90,254,1,0
+33,Mr1cw_Cc7jc,Close Friends,Lil Baby,close friends---lil baby,90,204,1,0
+34,AOz9V0NhJe8,That’s So True,Gracie Abrams,thats so true---gracie abrams,89,167,0,1
+35,xukbqwRuN5w,Choosin' Texas,Ella Langley,choosin texas---ella langley,89,232,0,1
+36,UgpIk0v8Z2g,Car's Outside,James Arthur,cars outside---james arthur,89,249,0,1
+37,qZTVU04UOO4,SWIM,BTS,swim---bts,89,160,0,1
+38,BU5kkhpgLz8,"Deewaniyat (From ""Ek Deewane Ki Deewaniyat"") (Original Motion Picture Soundtrack)",Vishal Mishra,deewaniyat---vishal mishra,89,258,0,1
+39,DZhNgVyIrHw,All My Life (feat. J. Cole),Lil Durk,all my life---lil durk,89,224,1,0
+40,zgZ52M4a_R0,All Eyez On Me (feat. Big Syke),2Pac,all eyez on me---2pac,89,308,1,0
+41,vOfyxPRunFM,Animal,KATSEYE,animal---katseye,88,159,0,1
 42,Q4AE3ub4nBM,RUDE!,Hearts2Hearts,rude---hearts2hearts,88,200,0,1
 43,8qNUnJlUOJA,Guzarish,Satinder Sartaaj,guzarish---satinder sartaaj,88,289,0,0
-44,XSTTBVFiObg,"Aura 10/10 (From ""Meesaya Murukku 2"")",Hiphop Tamizha,aura 1010---hiphop tamizha,87,130,0,0
-45,a58xaPrYhcQ,YAMA,DYSTINCT,yama---dystinct,87,160,0,0
-46,JCcUifiu3UU,Opalite,Taylor Swift,opalite---taylor swift,87,236,0,0
+44,JCcUifiu3UU,Opalite,Taylor Swift,opalite---taylor swift,87,236,0,1
+45,XSTTBVFiObg,"Aura 10/10 (From ""Meesaya Murukku 2"")",Hiphop Tamizha,aura 1010---hiphop tamizha,87,130,0,0
+46,a58xaPrYhcQ,YAMA,DYSTINCT,yama---dystinct,87,160,0,0
 47,P4UnrmPFPA4,"Naal Nachna (From ""Dhurandhar"")",Shashwat Sachdev,naal nachna---shashwat sachdev,87,156,0,0
 48,SBOwcGnwuKM,Udi Udi,Aneesh,udi udi---aneesh,86,162,0,0
 49,BmRX2g6-iQI,"Radhimaa [From ""Think Indie""] (feat. Sai Smriti)",Sai Abhyankkar,radhimaa---sai abhyankkar,86,260,0,0
-50,BVR3k32x9h0,Stop The Wedding!,Ashe,stop the wedding---ashe,86,200,0,0
-51,nXrFeFW0YoM,LAAVAN,Jasmine Sandlas,laavan---jasmine sandlas,86,186,0,0
-52,WVNs6uUd_d8,With You (feat. Omah Lay),Davido,with you---davido,86,137,0,0
-53,cmzCwz4NkOA,the cure,Olivia Rodrigo,the cure---olivia rodrigo,86,298,1,0
+50,nXrFeFW0YoM,LAAVAN,Jasmine Sandlas,laavan---jasmine sandlas,86,186,0,0
+51,cmzCwz4NkOA,the cure,Olivia Rodrigo,the cure---olivia rodrigo,86,298,1,0
+52,wyzSmQPuCJ0,WHATCHU KNO ABOUT ME,GloRilla,whatchu kno about me---glorilla,86,150,1,0
+53,fT6C_cdzXBQ,2AM,BigXthaPlug,2am---bigxthaplug,86,185,1,0
 54,tOaizzQG8Cw,"Pavazha Malli (From ""Think Indie"")",Sai Abhyankkar,pavazha malli---sai abhyankkar,85,210,0,1
-55,gDRL47NzG5o,On The Floor (Radio Edit),Jennifer Lopez,on the floor---jennifer lopez,85,210,0,1
-56,WKZO-CWeOVA,BIRDS OF A FEATHER,Billie Eilish,birds of a feather---billie eilish,85,210,0,1
-57,vOfyxPRunFM,Animal,KATSEYE,animal---katseye,85,210,0,1
-58,zAiIgYOH4Ys,KALYANI (Remix),ARJN,kalyani---arjn,85,210,0,1
-59,1aokooixKIo,Sparks,Coldplay,sparks---coldplay,85,210,0,1
-60,5HZ7QBnMX34,Smack That,Akon,smack that---akon,85,210,0,1
-61,xwPgWT-bgLE,Happier,Marshmello,happier---marshmello,85,210,0,1
-62,fRyhqobl0sk,All I Want for Christmas Is You,Mariah Carey,all i want for christmas is you---mariah carey,85,210,0,1
-63,zuaBRqUBhyw,Locked out of Heaven,Bruno Mars,locked out of heaven---bruno mars,85,210,0,1
-64,HgLfYfJtc8M,One Of The Girls,The Weeknd,one of the girls---the weeknd,85,210,0,1
-65,ZqSlV5LmrTg,Snooze,SZA,snooze---sza,85,210,0,1
-66,V2SVRJ6dcE4,Bones,Imagine Dragons,bones---imagine dragons,85,210,0,1
-67,ZSRzCbpIxZo,Snowman,Sia,snowman---sia,85,210,0,1
-68,7nVctvQVz0U,The Fate of Ophelia,Taylor Swift,the fate of ophelia---taylor swift,85,210,0,1
-69,ljAH6jNaApU,BbY WOW,KAROL G,bby wow---karol g,85,210,0,1
-70,ruqsS9BE1wY,Go Crazy,Chris Brown,go crazy---chris brown,85,210,0,1
-71,duOH5cKyS2A,"Lutt Le Gaya (From ""Dhurandhar"")",Shashwat Sachdev,lutt le gaya---shashwat sachdev,85,210,0,1
-72,4TZmNObLkAU,What It Sounds Like,HUNTR/X,what it sounds like---huntrx,85,210,0,1
-73,5F28ye50-Kc,Teh Hijau,Tulus,teh hijau---tulus,85,210,0,1
-74,i34pFNr42mc,Jamaican (Bam Bam),HUGEL,jamaican---hugel,85,210,0,1
-75,fImgNQqBxOA,Jackpot,Cheema Y,jackpot---cheema y,85,176,0,0
-76,ufCaQrNCUC4,Ashke,Karan Aujla,ashke---karan aujla,85,218,0,0
-77,fT6C_cdzXBQ,2AM,BigXthaPlug,2am---bigxthaplug,85,185,1,0
-78,JWxoRY7AFSw,Flower In A Hurricane [From GTAVI: Original Score] (feat. King Gizzard & The Lizard Wizard),Justice,flower in a hurricane---justice,85,225,0,0
-79,aiR3MSxIww0,Vaaroon Forever (From “Mirzapur The Movie”),Anand Bhaskar,vaaroon forever---anand bhaskar,85,253,0,0
-80,ndHnHIgQxys,Базовый минимум,Sabi,---sabi,85,136,0,0
-81,6KjVYeQ9SRw,Dracula (feat. JENNIE),Tame Impala,dracula---tame impala,85,210,1,0
-82,J2nV_tZkPFk,LET 'EM KNOW,T.I.,let em know---ti,84,180,0,0
-83,UHV0ja0vhzU,What You Need,Tems,what you need---tems,84,235,0,0
-84,hJSPG_oQvOk,ZEP (feat. Uncool MC),DJ Smallz,zep---dj smallz,83,309,0,0
+55,RmYCOm4ehKs,Save Your Tears,The Weeknd,save your tears---the weeknd,85,210,0,1
+56,aykb9pGfTR4,Copines,Aya Nakamura,copines---aya nakamura,85,210,0,1
+57,_GWKkqNoyEA,Counting Stars,OneRepublic,counting stars---onerepublic,85,210,0,1
+58,r7zTKRonHXM,Closer,The Chainsmokers,closer---the chainsmokers,85,210,0,1
+59,XDjB9E3YtUE,Heat Waves,Glass Animals,heat waves---glass animals,85,210,0,1
+60,vTMAa6zZ7jY,7 Years,Lukas Graham,7 years---lukas graham,85,210,0,1
+61,9kznlAwE-8o,Mockingbird,Eminem,mockingbird---eminem,85,210,0,1
+62,XfEMj-z3TtA,STAY,The Kid LAROI,stay---the kid laroi,85,210,0,1
+63,WKZO-CWeOVA,BIRDS OF A FEATHER,Billie Eilish,birds of a feather---billie eilish,85,210,0,1
+64,OIPmhkzN2ug,I Gotta Feeling,The Black Eyed Peas,i gotta feeling---the black eyed peas,85,210,0,1
+65,cc4og_BpscM,Wavin'  Flag (Coca-Cola® Celebration Mix),K'NAAN,wavin flag---knaan,85,210,0,1
+66,zAiIgYOH4Ys,KALYANI (Remix),ARJN,kalyani---arjn,85,210,0,1
+67,1aokooixKIo,Sparks,Coldplay,sparks---coldplay,85,210,0,1
+68,4FqGpT3yhUI,Replay,Iyaz,replay---iyaz,85,210,0,1
+69,5HZ7QBnMX34,Smack That,Akon,smack that---akon,85,210,0,1
+70,KSgKKSny0Qo,Summer,Calvin Harris,summer---calvin harris,85,210,0,1
+71,6xzN8Nt0Pok,I Wanna Dance with Somebody (Who Loves Me),Whitney Houston,i wanna dance with somebody---whitney houston,85,210,0,1
+72,fImgNQqBxOA,Jackpot,Cheema Y,jackpot---cheema y,85,176,0,0
+73,ufCaQrNCUC4,Ashke,Karan Aujla,ashke---karan aujla,85,218,0,0
+74,nyNm-dVBMoo,Ain't In LA,ADÉLA,aint in la---adla,85,185,1,0
+75,JWxoRY7AFSw,Flower In A Hurricane [From GTAVI: Original Score] (feat. King Gizzard & The Lizard Wizard),Justice,flower in a hurricane---justice,85,225,0,0
+76,aiR3MSxIww0,Vaaroon Forever (From “Mirzapur The Movie”),Anand Bhaskar,vaaroon forever---anand bhaskar,85,253,0,0
+77,tHJyXh5z1A8,Panaginip,nicole,panaginip---nicole,85,318,0,0
+78,ndHnHIgQxys,Базовый минимум,Sabi,---sabi,85,136,0,0
+79,h-zuG75Ds-w,Nicole Kidman,ADÉLA,nicole kidman---adla,85,182,1,0
+80,6KjVYeQ9SRw,Dracula (feat. JENNIE),Tame Impala,dracula---tame impala,85,210,1,0
+81,J2nV_tZkPFk,LET 'EM KNOW,T.I.,let em know---ti,84,180,0,0
+82,UHV0ja0vhzU,What You Need,Tems,what you need---tems,84,235,0,0
+83,xYsUSIuRhr0,Btmanna Ansak,Sherine,btmanna ansak---sherine,84,173,0,0
+84,AJm2PZjUjbg,WHISKEY WHISKEY (feat. Morgan Wallen),Moneybagg Yo,whiskey whiskey---moneybagg yo,84,162,1,0
 85,7C2b1EvvpUY,TAKA LA DENTRO,SEKIMANE,taka la dentro---sekimane,83,90,1,0
 86,ZMGNAvNs_20,Heaven Baby (feat. ZAYN),Ayra Starr,heaven baby---ayra starr,83,159,0,0
-87,slL2-2sNW_E,"FA FA FA (From ""O.M: Operation Mole"")",Sai Abhyankkar,fa fa fa---sai abhyankkar,82,177,0,0
-88,xN__tAA5yfo,Head Movement,Ez Maestro,head movement---ez maestro,80,387,1,0
-89,lxsSvAcg7XU,UKHETHE MINA,Ntencane,ukhethe mina---ntencane,80,321,0,0
-90,KCMCPsUpD3w,"Ala Bolelo (From ""Jailer 2"")",Anirudh Ravichander,ala bolelo---anirudh ravichander,80,241,0,0
-91,qdNeSV5UemY,Tu Na Samjhe,Hellow Raja,tu na samjhe---hellow raja,80,151,0,0
-92,d6caEKHc2E8,Amanxeba,Sami'Kay,amanxeba---samikay,79,416,0,0
-93,xRVY1QfwMis,Oh No,Rema,oh no---rema,79,196,0,0
-94,-6JPWC6uIXs,All Over You (Remix),Deobi,all over you---deobi,79,152,0,0
-95,KFcZLiCJGyU,So Good (feat. Kendrick Lamar),Jhené Aiko,so good---jhen aiko,79,238,1,0
-96,B8e5U33YuMc,BETHII BETHII (feat. ANATHII DEEJAY & FROSTIYANO),Bello B,bethii bethii---bello b,78,306,0,0
-97,6rxhfEw1TnA,Jogodo,Wizkid,jogodo---wizkid,78,189,0,0
-98,rJ4x_HUAEZU,Seanamarena (feat. Prince Benza),Makhadzi Entertainment,seanamarena---makhadzi entertainment,78,287,0,0
-99,z5UNdiSugjE,Usungikhombisile,Nkeshemba,usungikhombisile---nkeshemba,78,268,0,0
-100,kgqi8rgc-fU,Stofi Stofoza,PLG Chanty,stofi stofoza---plg chanty,77,270,0,0
-101,Q2U8Qk80-Es,Wewe,King Saha,wewe---king saha,76,178,0,0
-102,BXovOxEyDR4,Mzala (feat. Tango Supreme),Shakes & Les,mzala---shakes les,74,472,0,0
-103,0gk47dNVxjg,JALLA,Antigoni,jalla---antigoni,74,180,0,0
-104,4eyU67wF_q8,NGEKE (feat. Scotts Maphuma),N T S A K O XVI,ngeke---n t s a k o xvi,74,430,0,0
-105,H7CF7D4MvPU,The Chant (Deep Grove),CalebX,the chant---calebx,74,386,0,0
-106,cMXhPDFQQao,MIX LO NUEVO 2026,Previa & Fiesta,mix lo nuevo 2026---previa fiesta,72,1858,0,0
-107,VlU-YhBzLoI,Just A Woman,Lainey Wilson,just a woman---lainey wilson,71,225,0,0
-108,LbKLYYWngrM,Amapiano 2026 Mixtape 0.4,DJ 2EFFECTS,amapiano 2026 mixtape 04---dj 2effects,69,2792,0,0
-109,s_K_BhGUH3s,Party Till 2026 (Mixtape),DJ Landlord,party till 2026---dj landlord,66,2157,0,0
-110,3ewSMHNHhCU,Party Mixtape 2026 (Full Mix),DJ 2EFFECTS,party mixtape 2026---dj 2effects,64,2884,0,0
-111,n6ra7E78z1g,2026 NAIJA LATEST l,Dj Wizkel,2026 naija latest l---dj wizkel,64,1530,1,0
-112,zoQlNQ7jBdo,Top Christmas Songs of All Time 2027 Best Pop Christmas Hits Christmas Music,NY TUBE,top christmas songs of all time 2027 best pop christmas hits christmas music---ny tube,62,4066,0,0
-113,lzoidagFFD8,R&B Playlist – Latest R&B 2026 Songs – R&B Mix 2026 (After Hours Echo),ELIØ,rb playlist latest rb 2026 songs rb mix 2026---eli,61,2004,0,0
-114,8lGpmDxT98o,Top Hits 2026 Best English Songs 2026 -Trending Music 2026 New Pop & Latest Pop Songs,Lumivox,top hits 2026 best english songs 2026 trending music 2026 new pop latest pop songs---lumivox,59,1329,0,0
-115,ncpXW2YpdnE,New R&B 2026 Songs – R&B Album Mix 2026 – Bedroom,KaYeN,new rb 2026 songs rb album mix 2026 bedroom---kayen,59,2624,0,0
-116,od0-WJS1HT4,"Ultimate Latino DJ Party Mix 2026 Reggaeton, EDM Dance Hits & Nonstop Club Anthems",DJ Pissek,ultimate latino dj party mix 2026 reggaeton edm dance hits nonstop club anthems---dj pissek,58,9494,0,0
-117,EHv-thkrwyg,Top 100 Songs 2026 (Billboard 2026 Top 100 & Top Hits),ELIE.D,top 100 songs 2026---elied,57,3621,0,0
-118,mIJ0vv4Men8,DJ Party Mix 2026 l Best EDM Dance Hits | Ultimate Gym & Workout Playlist,DJ Pissek,dj party mix 2026 l best edm dance hits---dj pissek,57,7813,0,0
-119,vxb3kN32x_M,Pop Hits 2026 Playlist Hyperparty vibes,Hidden Tunes,pop hits 2026 playlist hyperparty vibes---hidden tunes,55,5143,0,0
-120,BKcV7VkpWv0,Top Hits 2026 (New Popular Songs 2026 Best English Songs Best Music),Lumivox,top hits 2026---lumivox,54,872,0,0
-121,E_NYnfGYOP8,10 Best Songs of 2026,Kimleang Alone,10 best songs of 2026---kimleang alone,52,2263,0,0
+87,D5KTBZZhbiA,Ogechi [Remix] (feat. Davido),BoyPee,ogechi---boypee,83,193,0,0
+88,up1F8Cl8Kbc,KIYAMAM,Sibel Can,kiyamam---sibel can,83,147,0,0
+89,fpr2AM8ziEs,Shabang,Drake,shabang---drake,82,189,1,0
+90,slL2-2sNW_E,"FA FA FA (From ""O.M: Operation Mole"")",Sai Abhyankkar,fa fa fa---sai abhyankkar,82,177,0,0
+91,YxyHh1llzH8,WTF GOIN (feat. 21 Savage),Belly Gang Kushington,wtf goin---belly gang kushington,82,185,1,0
+92,RKZ2BJNgass,Dead Fresh,Lil Baby,dead fresh---lil baby,81,158,1,0
+93,-lyBxb7nagk,POP DAT THANG (Official Remix) (feat. Yung Miami),DaBaby,pop dat thang---dababy,81,139,1,0
+94,smSFhPUL4F4,Remember,Tman Xpress,remember---tman xpress,81,426,0,0
+95,977mwECmDs4,Bow Bow Bow,Zeddy Will,bow bow bow---zeddy will,80,139,0,0
+96,KCMCPsUpD3w,"Ala Bolelo (From ""Jailer 2"")",Anirudh Ravichander,ala bolelo---anirudh ravichander,80,241,0,0
+97,qdNeSV5UemY,Tu Na Samjhe,Hellow Raja,tu na samjhe---hellow raja,80,151,0,0
+98,xRVY1QfwMis,Oh No,Rema,oh no---rema,79,196,0,0
+99,KFcZLiCJGyU,So Good (feat. Kendrick Lamar),Jhené Aiko,so good---jhen aiko,79,238,1,0
+100,Vju0r2SJ4lA,Dangerous,Kevin Gates,dangerous---kevin gates,79,208,1,0
+101,B8e5U33YuMc,BETHII BETHII (feat. ANATHII DEEJAY & FROSTIYANO),Bello B,bethii bethii---bello b,78,306,0,0
+102,rJ4x_HUAEZU,Seanamarena (feat. Prince Benza),Makhadzi Entertainment,seanamarena---makhadzi entertainment,78,287,0,0
+103,JNvtCrNZur4,I See Why,Moneybagg Yo,i see why---moneybagg yo,78,184,1,0
+104,0lkNmRHXxvA,GIVE IT ALL,BigXthaPlug,give it all---bigxthaplug,77,121,0,0
+105,Q2U8Qk80-Es,Wewe,King Saha,wewe---king saha,76,178,0,0
+106,iDYZvg8MrV4,Angela,John Blaq,angela---john blaq,75,212,0,0
+107,H7CF7D4MvPU,The Chant (Deep Grove),CalebX,the chant---calebx,74,386,0,0
+108,A0XG1rIu4jQ,WE ON,T.I.,we on---ti,74,178,1,0
+109,sXsY9gj5zXk,Top Uh It,Lil Baby,top uh it---lil baby,74,147,1,0
+110,AjpRd_teDVo,DADDY,Da Agent Official,daddy---da agent official,72,171,0,0
+111,YuLYDsn-_58,Simi Kanje (feat. Focalistic & Mas Musiq),Daliwonga,simi kanje---daliwonga,72,335,0,0
+112,QFjhuG9oe8g,Anthem,Usimamane,anthem---usimamane,70,202,1,0
+113,bTjtSxwy6uA,ULTRA BEATS (BASS BOOSTED CLUB MIX 2026),ULTRA BEATS MUSIC,ultra beats---ultra beats music,67,2417,0,0
+114,3ewSMHNHhCU,Party Mixtape 2026 (Full Mix),DJ 2EFFECTS,party mixtape 2026---dj 2effects,64,2884,0,0
+115,n6ra7E78z1g,2026 NAIJA LATEST l,Dj Wizkel,2026 naija latest l---dj wizkel,64,1530,1,0
+116,lzoidagFFD8,R&B Playlist – Latest R&B 2026 Songs – R&B Mix 2026 (After Hours Echo),ELIØ,rb playlist latest rb 2026 songs rb mix 2026---eli,61,2004,0,0
+117,8lGpmDxT98o,Top Hits 2026 Best English Songs 2026 -Trending Music 2026 New Pop & Latest Pop Songs,Lumivox,top hits 2026 best english songs 2026 trending music 2026 new pop latest pop songs---lumivox,59,1329,0,0
+118,ncpXW2YpdnE,New R&B 2026 Songs – R&B Album Mix 2026 – Bedroom,KaYeN,new rb 2026 songs rb album mix 2026 bedroom---kayen,59,2624,0,0
+119,EHv-thkrwyg,Top 100 Songs 2026 (Billboard 2026 Top 100 & Top Hits),ELIE.D,top 100 songs 2026---elied,57,3621,0,0
+120,mIJ0vv4Men8,DJ Party Mix 2026 l Best EDM Dance Hits | Ultimate Gym & Workout Playlist,DJ Pissek,dj party mix 2026 l best edm dance hits---dj pissek,57,7813,0,0
+121,vxb3kN32x_M,Pop Hits 2026 Playlist Hyperparty vibes,Hidden Tunes,pop hits 2026 playlist hyperparty vibes---hidden tunes,55,5143,0,0
+122,BKcV7VkpWv0,Top Hits 2026 (New Popular Songs 2026 Best English Songs Best Music),Lumivox,top hits 2026---lumivox,54,872,0,0
+123,E_NYnfGYOP8,10 Best Songs of 2026,Kimleang Alone,10 best songs of 2026---kimleang alone,52,2263,0,0
+124,8jnJtL-_lBc,Top Hits 2026 Music 2026 New Songs,Lumivox,top hits 2026 music 2026 new songs---lumivox,52,1306,0,0
+125,jDIgCu6U5HQ,Gangsta Banger Dark Hip Hop Rap 2026 Prod Premierarena Beats,Premier Arena,gangsta banger dark hip hop rap 2026 prod premierarena beats---premier arena,52,221,0,0
+126,_2kdyXznlbU,Whip Clean,Le$,whip clean---le,52,158,1,0
